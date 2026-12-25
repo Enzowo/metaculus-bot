@@ -1,0 +1,94 @@
+name: Metaculus FutureEval Live Bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      tournament:
+        description: "Metaculus tournament slug or ID (e.g. minibench or bot-testing-area)"
+        required: false
+        default: "minibench"
+        type: string
+      max_questions:
+        description: "Maximum open questions to scan/process per trigger"
+        required: false
+        default: "20"
+        type: string
+      dry_run:
+        description: "Set true to validate without submitting to Metaculus"
+        required: false
+        default: "false"
+        type: string
+      concurrency:
+        description: "Max concurrent questions (asyncio.Semaphore)"
+        required: false
+        default: "3"
+        type: string
+
+# Prevent overlapping runs if cron-job.org triggers while a prior run is finishing.
+concurrency:
+  group: metaculus-live-bot-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run-forecaster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+
+      - name: Run live Metaculus forecaster
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_BASE_URL: ${{ secrets.DEEPSEEK_BASE_URL }}
+          DEEPSEEK_MODEL: ${{ secrets.DEEPSEEK_MODEL }}
+          STRONG_MODEL_1: ${{ secrets.STRONG_MODEL_1 }}
+          ENSEMBLE_MODELS: ${{ secrets.ENSEMBLE_MODELS }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          ASKNEWS_CLIENT_ID: ${{ secrets.ASKNEWS_CLIENT_ID }}
+          ASKNEWS_CLIENT_SECRET: ${{ secrets.ASKNEWS_CLIENT_SECRET }}
+          ENABLE_BINARY_PY_AGENT: "true"
+          LLM_MAX_CONCURRENCY: ${{ inputs.concurrency || '3' }}
+          LLM_TIMEOUT_SECONDS: "180"
+          QUESTION_TIMEOUT_SECONDS: "420"
+        run: |
+          TOURNAMENT="${{ inputs.tournament || 'minibench' }}"
+          MAX_Q="${{ inputs.max_questions || '20' }}"
+          CONC="${{ inputs.concurrency || '3' }}"
+          DRY_RUN="${{ inputs.dry_run || 'false' }}"
+
+          ARGS=(
+            -m src.run_live
+            --mode live
+            --tournament "${TOURNAMENT}"
+            --max-questions "${MAX_Q}"
+            --concurrency "${CONC}"
+            --output-json runs/live_summary.json
+          )
+          if [ "${DRY_RUN}" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+
+          python "${ARGS[@]}"
+
+      - name: Upload run summary artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: metaculus-live-summary-${{ github.run_id }}
+          path: runs/live_summary.json
+          if-no-files-found: ignore
+          retention-days: 14
