@@ -1,0 +1,130 @@
+{
+  "post_id": 45098,
+  "question_id": 45244,
+  "title": "Will South Korea announce a specific date for the 5th Nuri rocket launch before September 1, 2026?",
+  "question_type": "binary",
+  "open_time": "2026-08-15T06:00:00Z",
+  "scheduled_close_time": "2026-08-15T09:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "space_policy/south_korea_spaceflight",
+  "official_resolution_urls": [
+    "https://www.kasa.go.kr/",
+    "https://en.wikipedia.org/wiki/Nuri_\\(rocket\\",
+    "https://en.wikipedia.org/wiki/Nuri_\\(rocket\\)"
+  ],
+  "search_queries": [
+    "KASA Nuri fifth launch launch management committee late August 2026 specific date",
+    "South Korea fifth Nuri rocket delayed October 2026 nanosatellite thruster tests",
+    "Korea JoongAng Daily August 2 2026 fifth Nuri rocket launch delayed October"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 2 official URL(s) (https://www.kasa.go.kr/, https://en.wikipedia.org/wiki/Nuri_\\(rocket\\), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: Will South Korea announce a specific date for the 5th Nuri rocket launch before September 1, 2026?",
+      "url": "https://www.metaculus.com/questions/45098/",
+      "published_at": "2026-08-15T06:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nKorea JoongAng Daily (August 2, 2026): [Fifth Nuri rocket launch delayed to October over satellite thruster tests](https://www.koreajoongangdaily.com/korea/fifth-nuri-rocket-launch-delayed-to-october-over-satellite-thruster-tests/12803873)\n\n> The fifth launch of Korea's homegrown Nuri rocket has been postponed until October due to problems with thrusters on nanosatellites to be carried aboard the vehicle, officials said Sunday.\n\n> According to the Korea AeroSpace Administration (KASA) and the KAIST Satellite Technology Research Center, the launch was delayed from its original schedule to allow time to replace and test underperforming thrusters on some nanosatellite payloads.\n\n> Thrusters provide the propulsion needed for satellites to adjust or maintain their orbits and are key components for nanosatellites that fly in formation while maintaining fixed intervals.\n\n> The final launch date will be determined at a launch management committee meeting scheduled for late August, he added.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 45088, \"question_id\": 45238}}`\n\nResolution Criteria:\nThis question resolves as **Yes** if, according to [credible sources](https://www.metaculus.com/faq/#definitions), before September 1, 2026 a body with the authority to do so, such as the launch management committee of the [Korea AeroSpace Administration](https://www.kasa.go.kr/), announces a single specific date for the fifth [launch](https://en.wikipedia.org/wiki/Nuri_\\(rocket\\)#Launches) of the Nuri rocket.&#x20;\n\nFine Print:\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/45088) which opened on 2026-08-07 09:00:00. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.kasa.go.kr/",
+          "https://en.wikipedia.org/wiki/Nuri_\\(rocket\\"
+        ],
+        "background_urls": [
+          "https://www.koreajoongangdaily.com/korea/fifth-nuri-rocket-launch-delayed-to-october-over-satellite-thruster-tests/12803873"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "space_policy/south_korea_spaceflight",
+    "official_resolution_urls": [
+      "https://www.kasa.go.kr/",
+      "https://en.wikipedia.org/wiki/Nuri_\\(rocket\\",
+      "https://en.wikipedia.org/wiki/Nuri_\\(rocket\\)"
+    ],
+    "key_facts": [
+      "Korea JoongAng Daily reported on August 2, 2026 that the fifth Nuri rocket launch was postponed until October due to underperforming thrusters on nanosatellite payloads.",
+      "KASA and the KAIST Satellite Technology Research Center stated the delay allowed time to replace and test thrusters on some nanosatellite payloads.",
+      "The final launch date was reported to be determined at a launch management committee meeting scheduled for late August 2026.",
+      "The question resolves Yes only if an authorized body, such as KASA's launch management committee, announces a single specific date before September 1, 2026.",
+      "The scheduled question window opens at 2026-08-15T06:00:00Z and closes at 2026-08-15T09:00:00Z."
+    ],
+    "baseline_metrics": [
+      "Fifth Nuri rocket launch",
+      "Launch delayed to October 2026 from its original schedule",
+      "Launch management committee meeting scheduled for late August 2026",
+      "Resolution deadline before September 1, 2026"
+    ],
+    "key_dates_and_deadlines": [
+      "2026-08-02: Korea JoongAng Daily report on the delay",
+      "Late August 2026: scheduled launch management committee meeting",
+      "2026-09-01: deadline for announcement of a specific launch date",
+      "2026-08-15T09:00:00Z: scheduled close time"
+    ],
+    "resolution_edge_cases": [
+      "The announcement must specify a single specific date, not merely a month or general timeframe.",
+      "The announcing body must have authority to set or announce the launch date, such as KASA's launch management committee.",
+      "The announcement must occur before September 1, 2026.",
+      "The fine print in the supplied context is truncated, so additional resolution caveats may exist."
+    ],
+    "information_gaps": [
+      "The full fine print and any supplementary resolution details are truncated in the verified context.",
+      "The KASA official page and Wikipedia Nuri launch page were not scraped because live access was marked unverified_time_cutoff.",
+      "Generic news search and prediction-market snapshots were disabled or unavailable, so there is no verified pre-cutoff update after the August 2, 2026 report."
+    ],
+    "compressed_summary": "As of the question open time, verified context reports that South Korea's fifth Nuri rocket launch was delayed to October 2026 because of nanosatellite thruster issues. KASA and KAIST researchers were cited, and the final date was expected to be set at a launch management committee meeting in late August 2026. The question resolves Yes only if an authorized body announces a single specific date before September 1, 2026. No verified pre-cutoff source confirms whether such a date had already been announced."
+  },
+  "created_at_utc": "2026-12-24T14:13:41.449281+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1138,
+    "completion_tokens": 1391,
+    "total_tokens": 2529
+  },
+  "compression_latency_seconds": 5.1211,
+  "warnings": []
+}

@@ -1,0 +1,141 @@
+{
+  "post_id": 45174,
+  "question_id": 45363,
+  "title": "What will be the Boliviano-USD exchange rate on August 31, 2026?",
+  "question_type": "numeric",
+  "open_time": "2026-08-14T14:00:00Z",
+  "scheduled_close_time": "2026-08-14T17:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "macroeconomics",
+  "official_resolution_urls": [
+    "https://www.bcb.gob.bo/?q=cotizaciones_tc"
+  ],
+  "search_queries": [
+    "Bolivia boliviano exchange rate August 2026 BCB managed float",
+    "BCB cotizaciones tipo de cambio boliviano dólar agosto 2026",
+    "Bolivia IMF liquidity crisis boliviano exchange rate July 2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://www.bcb.gob.bo/?q=cotizaciones_tc), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Fetched 1 verified pre-cutoff FRED series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: What will be the Boliviano-USD exchange rate on August 31, 2026?",
+      "url": "https://www.metaculus.com/questions/45174/",
+      "published_at": "2026-08-14T14:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nFrom 2011 to 2026, the Bolivian boliviano was pegged to the US dollar, maintaining a fixed exchange rate of roughly 6.9 bolivianos per dollar.\n\nAlthough the currency avoided major issues for most of this period, during 2023, the government could no longer defend the rate, and a secondary rate emerged alongside surging inflation. Following the [2025 election](https://en.wikipedia.org/wiki/2025_Bolivian_general_election) of Rodrigo Paz, the government substantially restructured the budget, facing [large-scale protests](https://en.wikipedia.org/wiki/2026_Bolivian_protests) in response, but avoided immediate changes to the peg system.\n\nOn June 26, 2026, the Government of Bolivia [announced the end](https://www.reuters.com/world/americas/bolivia-ends-15-year-dollar-peg-attempt-restore-economic-stability-2026-06-27/) of the fixed exchange rate, and established a flexible exchange rate. Initially set at 9.73 on June 29, each day's exchange rate is set based upon actual currency transactions, creating what is known as a managed float.\n\nAs of July 29, 2026, the rate has further depreciated to 11.80, as the country continues to face severe liquidity issues, and looks towards a [potential IMF deal](https://www.riotimesonline.com/bolivia-imf-agreement-indispensable-fx-crisis-2026/).\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 44963, \"question_id\": 45106}}`\n\nResolution Criteria:\nThis question will resolve as the official Boliviano-US Dollar reference exchange rate on August 31, 2026, as reported by the [Central Bank of Bolivia](https://www.bcb.gob.bo/?q=cotizaciones_tc).\n\nFine Print:\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/44963) which opened on 2026-08-10 17:00:00. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.bcb.gob.bo/?q=cotizaciones_tc"
+        ],
+        "background_urls": [
+          "https://en.wikipedia.org/wiki/2025_Bolivian_general_election",
+          "https://en.wikipedia.org/wiki/2026_Bolivian_protests",
+          "https://www.reuters.com/world/americas/bolivia-ends-15-year-dollar-peg-attempt-restore-economic-stability-2026-06-27/",
+          "https://www.riotimesonline.com/bolivia-imf-agreement-indispensable-fx-crisis-2026/"
+        ]
+      }
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "title": "FRED CPIAUCSL: US Consumer Price Index for All Urban Consumers (<= 2026-08-13)",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2025-07-10&coed=2026-08-13",
+      "published_at": "2026-08-01T00:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Recent pre-cutoff observations: 2026-01-01: 326.588 | 2026-02-01: 327.46 | 2026-03-01: 330.293 | 2026-04-01: 332.407 | 2026-05-01: 333.979 | 2026-06-01: 332.568 | 2026-07-01: 332.813 | 2026-08-01: 334.131",
+      "metadata": {
+        "series_id": "CPIAUCSL",
+        "cutoff_end_date": "2026-08-13"
+      }
+    }
+  ],
+  "summary": {
+    "domain": "macroeconomics",
+    "official_resolution_urls": [
+      "https://www.bcb.gob.bo/?q=cotizaciones_tc"
+    ],
+    "key_facts": [
+      "Bolivia maintained a pegged Boliviano-USD rate near 6.9 Bs/USD from 2011 until the peg was ended on June 26, 2026.",
+      "The government established a managed float with an initial rate of 9.73 Bs/USD on June 29, 2026.",
+      "As of July 29, 2026, the rate had depreciated to 11.80 Bs/USD amid severe liquidity issues.",
+      "Bolivia was reportedly seeking a potential IMF agreement as of the pre-cutoff context.",
+      "The official resolution source is the Central Bank of Bolivia reference exchange rate."
+    ],
+    "baseline_metrics": [
+      "6.9 Bs/USD approximate fixed peg from 2011 to 2026",
+      "9.73 Bs/USD initial managed-float rate on 2026-06-29",
+      "11.80 Bs/USD reported rate as of 2026-07-29",
+      "FRED CPIAUCSL 2026-08-01: 334.131"
+    ],
+    "key_dates_and_deadlines": [
+      "Open time: 2026-08-14T14:00:00Z",
+      "Scheduled close time: 2026-08-14T17:00:00Z",
+      "Resolution date: 2026-08-31"
+    ],
+    "resolution_edge_cases": [
+      "Resolution uses the official BCB reference exchange rate on August 31, 2026, not a market or secondary rate.",
+      "Unit is Bs/USD.",
+      "Scaling bounds are min=7.0 and max=20.0 with both bounds open, so qualifying values must be strictly greater than 7.0 and strictly less than 20.0.",
+      "No specific timezone or publication time for the August 31 reference rate is provided in the verified context."
+    ],
+    "information_gaps": [
+      "The official BCB resolution page could not be scraped because its time cutoff was unverified.",
+      "General news search was disabled, so pre-cutoff reporting after July 29, 2026 could not be verified.",
+      "No verified prediction-market anchor or post-July 29 exchange-rate observation was available."
+    ],
+    "compressed_summary": "As of the open time, verified context states that Bolivia ended its long-standing peg near 6.9 Bs/USD on June 26, 2026 and introduced a managed float initially set at 9.73 on June 29. The rate reportedly depreciated to 11.80 Bs/USD by July 29 amid severe liquidity issues and discussion of a potential IMF deal. Resolution depends on the BCB official reference rate on August 31, 2026, but the live official page and post-July 29 news could not be verified under cutoff restrictions."
+  },
+  "created_at_utc": "2026-12-24T14:13:47.144672+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 1168,
+    "total_tokens": 2484
+  },
+  "compression_latency_seconds": 4.4399,
+  "warnings": []
+}

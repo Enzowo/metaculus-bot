@@ -1,0 +1,128 @@
+{
+  "post_id": 45175,
+  "question_id": 45365,
+  "title": "Will the WHO report that the 2026 Ebola outbreak has spread to a 7th Congo province before September 7, 2026?",
+  "question_type": "binary",
+  "open_time": "2026-08-16T12:30:00Z",
+  "scheduled_close_time": "2026-08-16T15:30:00Z",
+  "strict_no_leakage": true,
+  "domain": "public_health",
+  "official_resolution_urls": [
+    "https://www.who.int/emergencies/emergency-events/item/2026-e000253",
+    "https://en.wikipedia.org/wiki/2026_Ebola_epidemic",
+    "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614"
+  ],
+  "search_queries": [
+    "site:who.int 2026 Bundibugyo virus Ebola Democratic Republic of the Congo province August 2026",
+    "WHO 2026 Ebola outbreak DRC provinces Bas-Uele Ituri North Kivu South Kivu Haut-Uele Tshopo",
+    "2026 Bundibugyo virus disease DRC seventh province WHO report"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 2 official URL(s) (https://www.who.int/emergencies/emergency-events/item/2026-e000253, https://en.wikipedia.org/wiki/2026_Ebola_epidemic), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: Will the WHO report that the 2026 Ebola outbreak has spread to a 7th Congo province before September 7, 2026?",
+      "url": "https://www.metaculus.com/questions/45175/",
+      "published_at": "2026-08-16T12:30:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nWHO Disease Outbreak News August 1, 2026: [Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614):\r\n\r\n> The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo is intensifying, with sustained transmission and continued increases in reported cases and deaths. Initially confined to the Mongbwalu health zone in Ituri Province, over the last two months, the outbreak has expanded to five provinces (Ituri, North Kivu, South Kivu, Haut-Uélé and Tshopo), now affecting 49 health zones. The outbreak is now the largest Ebola outbreak ever reported in the Democratic Republic of the Congo. As of 30 July 2026, a total of 3605 confirmed cases, including 1587 deaths, have been reported, corresponding to a crude case fatality ratio (CFR) of 44%. The continued increase in cases, expanding geographic spread, and persistently high mortality underscore the rapidly evolving nature of this public health emergency.\r\n\r\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 45090, \"question_id\": 45240}}`\n\nResolution Criteria:\nThis question resolves as **Yes** if, before September 7, 2026, the World Health Organization [reports](https://www.who.int/emergencies/emergency-events/item/2026-e000253) that the 2026 Bundibugyo virus disease [outbreak](https://en.wikipedia.org/wiki/2026_Ebola_epidemic) in the Democratic Republic of the Congo has expanded to a province other than Ituri, North Kivu, South Kivu, Haut-Uélé, Tshopo or Bas-Uele.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.who.int/emergencies/emergency-events/item/2026-e000253",
+          "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
+        ],
+        "background_urls": [
+          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "public_health",
+    "official_resolution_urls": [
+      "https://www.who.int/emergencies/emergency-events/item/2026-e000253",
+      "https://en.wikipedia.org/wiki/2026_Ebola_epidemic",
+      "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614"
+    ],
+    "key_facts": [
+      "WHO Disease Outbreak News dated August 1, 2026 reported a Bundibugyo virus disease outbreak in DRC expanding to five provinces: Ituri, North Kivu, South Kivu, Haut-Uélé, and Tshopo.",
+      "The August 1 report stated the outbreak affected 49 health zones and was the largest Ebola outbreak ever reported in DRC.",
+      "Resolution requires WHO to report, before September 7, 2026, spread to a province other than Ituri, North Kivu, South Kivu, Haut-Uélé, Tshopo, or Bas-Uele.",
+      "The question describes the target as a '7th Congo province,' while the resolution criteria exclude six named provinces, including Bas-Uele."
+    ],
+    "baseline_metrics": [
+      "As of July 30, 2026: 3,605 confirmed cases and 1,587 deaths.",
+      "Crude case fatality ratio reported as 44%.",
+      "Geographic spread as of August 1, 2026: 5 provinces and 49 health zones."
+    ],
+    "key_dates_and_deadlines": [
+      "Question open time: 2026-08-16T12:30:00Z.",
+      "Scheduled close time: 2026-08-16T15:30:00Z.",
+      "Resolution deadline: before 2026-09-07.",
+      "WHO situation data cited as of 2026-07-30; WHO report published 2026-08-01."
+    ],
+    "resolution_edge_cases": [
+      "Resolution depends on WHO reporting the expansion, not merely on other sources or case counts.",
+      "The exclusion list contains six provinces, including Bas-Uele, despite the question framing a '7th' province; any province outside that six-province list would satisfy the wording.",
+      "The opening report lists only five affected provinces, so the status of Bas-Uele and any post-August-1 spread is material.",
+      "Must occur before September 7, 2026, according to the stated resolution deadline."
+    ],
+    "information_gaps": [
+      "Official WHO and Wikipedia resolution pages were not scraped because live access is unverified against the time cutoff.",
+      "General news search was disabled, so post-August-1 provincial spread cannot be verified from available pre-cutoff evidence.",
+      "The provided evidence does not explain the discrepancy between the five provinces listed in the August 1 report and the six provinces excluded by the resolution criteria, including Bas-Uele."
+    ],
+    "compressed_summary": "As of the 2026-08-16 open time, verified context cites a WHO August 1 report stating that the DRC Bundibugyo virus disease outbreak had expanded to five provinces—Ituri, North Kivu, South Kivu, Haut-Uélé, and Tshopo—affecting 49 health zones, with 3,605 confirmed cases and 1,587 deaths as of July 30. Resolution requires a WHO report before September 7, 2026 that the outbreak reached a province outside the six-province exclusion list, which additionally includes Bas-Uele. No verified post-August-1 WHO update or news evidence was available in the pre-cutoff audit."
+  },
+  "created_at_utc": "2026-12-24T14:13:42.721263+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1191,
+    "completion_tokens": 1214,
+    "total_tokens": 2405
+  },
+  "compression_latency_seconds": 10.7263,
+  "warnings": []
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "selected_at_utc": "2026-12-25T13:07:34.907190+00:00",
+  "winning_experiment": "exp_b_strong_single",
+  "selection_rationale": "Selected `exp_b_strong_single` (deepseek-v4-pro) with Baseline Log Score +0.2023, Log Score -0.9683, Brier/RPS 0.2542, zero truncations (0), zero timeouts/failures (0), zero CDF failures (0), and estimated $0.0257/question.",
+  "evidence_lock_sha256": "ee522cf0678db4d3",
+  "forecasting": {
+    "mode": "two_stage_with_evidence",
+    "models": [
+      "deepseek-v4-pro"
+    ],
+    "samples_per_model": 1,
+    "max_tokens": 16384,
+    "timeout_seconds": 180.0,
+    "temperature": 0.2,
+    "max_format_retries": 1,
+    "disagreement_shrinkage_k": null,
+    "enable_python_agent": false,
+    "prob_min": 0.03,
+    "prob_max": 0.97
+  },
+  "retrieval": {
+    "strict_no_leakage": true,
+    "use_cached_bundles_for_backtest": true,
+    "compression_model": "deepseek-flash",
+    "connectors": [
+      "question_embedded_context",
+      "historical_finance_macro_fred",
+      "general_news_search",
+      "official_resolution_page",
+      "prediction_market_anchor"
+    ]
+  },
+  "metaculus": {
+    "practice_tournament_slug": "bot-testing-area",
+    "practice_project_id": 32977,
+    "is_private_comment": true,
+    "skip_if_exists": true,
+    "dry_run_default": true
+  },
+  "benchmark_summary": {
+    "exp_a_cheap_single": {
+      "overall_log_score": -0.990388,
+      "overall_baseline_log_score": 0.180147,
+      "overall_brier_or_rps": 0.254113,
+      "estimated_cost_per_question_usd": 0.00154,
+      "truncation_count": 0,
+      "cdf_failed": 0
+    },
+    "exp_b_strong_single": {
+      "overall_log_score": -0.968255,
+      "overall_baseline_log_score": 0.20228,
+      "overall_brier_or_rps": 0.254245,
+      "estimated_cost_per_question_usd": 0.02574,
+      "truncation_count": 0,
+      "cdf_failed": 0
+    },
+    "exp_c_ensemble": {
+      "overall_log_score": -0.989717,
+      "overall_baseline_log_score": 0.180818,
+      "overall_brier_or_rps": 0.261314,
+      "estimated_cost_per_question_usd": 0.02939,
+      "truncation_count": 3,
+      "cdf_failed": 0
+    },
+    "exp_d_agent": {
+      "overall_log_score": -1.062119,
+      "overall_baseline_log_score": 0.108415,
+      "overall_brier_or_rps": 0.247074,
+      "estimated_cost_per_question_usd": 0.0357,
+      "truncation_count": 1,
+      "cdf_failed": 0
+    }
+  }
+}

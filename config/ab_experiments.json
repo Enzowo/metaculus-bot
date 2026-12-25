@@ -1,0 +1,91 @@
+{
+  "description": "Stage 3 Controlled A/B Experiment Matrix (strictly locked to Stage 2 cache/evidence_bundles/)",
+  "pricing_usd_per_1m_tokens": {
+    "deepseek-flash": {
+      "input": 0.14,
+      "output": 0.28
+    },
+    "deepseek-v4-pro": {
+      "input": 0.55,
+      "output": 2.19
+    },
+    "deepseek-chat": {
+      "input": 0.27,
+      "output": 1.10
+    },
+    "deepseek-reasoner": {
+      "input": 0.55,
+      "output": 2.19
+    },
+    "gpt-4o": {
+      "input": 2.50,
+      "output": 10.00
+    },
+    "o3-mini": {
+      "input": 1.10,
+      "output": 4.40
+    },
+    "claude-3-7-sonnet": {
+      "input": 3.00,
+      "output": 15.00
+    },
+    "gemini-2.5-pro": {
+      "input": 1.25,
+      "output": 10.00
+    },
+    "_default": {
+      "input": 0.50,
+      "output": 2.00
+    }
+  },
+  "experiments": [
+    {
+      "name": "exp_a_cheap_single",
+      "description": "Cheap model (DEEPSEEK_MODEL) single-sample two-stage baseline on locked evidence bundles",
+      "models_source": "cheap",
+      "samples_per_model": 1,
+      "max_tokens": 4096,
+      "timeout_seconds": 90.0,
+      "temperature": 0.2,
+      "max_format_retries": 1,
+      "disagreement_shrinkage_k": null,
+      "enable_python_agent": false
+    },
+    {
+      "name": "exp_b_strong_single",
+      "description": "Single flagship strong reasoning model (STRONG_MODEL_1) with expanded max_tokens & timeout to guarantee zero truncation",
+      "models_source": "strong",
+      "samples_per_model": 1,
+      "max_tokens": 16384,
+      "timeout_seconds": 180.0,
+      "temperature": 0.2,
+      "max_format_retries": 1,
+      "disagreement_shrinkage_k": null,
+      "enable_python_agent": false
+    },
+    {
+      "name": "exp_c_ensemble",
+      "description": "Multi-model mean ensemble (ENSEMBLE_MODELS, fallback [DEEPSEEK_MODEL, STRONG_MODEL_1]) with cross-50% disagreement shrinkage k=0.8 and 201-pt CDF pointwise mean",
+      "models_source": "ensemble",
+      "samples_per_model": 1,
+      "max_tokens": 16384,
+      "timeout_seconds": 180.0,
+      "temperature": 0.2,
+      "max_format_retries": 1,
+      "disagreement_shrinkage_k": 0.8,
+      "enable_python_agent": false
+    },
+    {
+      "name": "exp_d_agent",
+      "description": "Strong reasoning model + sandboxed Python quantitative verification layer strictly inside the same locked evidence bundle",
+      "models_source": "strong",
+      "samples_per_model": 1,
+      "max_tokens": 16384,
+      "timeout_seconds": 180.0,
+      "temperature": 0.2,
+      "max_format_retries": 1,
+      "disagreement_shrinkage_k": null,
+      "enable_python_agent": true
+    }
+  ]
+}

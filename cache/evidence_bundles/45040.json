@@ -1,0 +1,124 @@
+{
+  "post_id": 45040,
+  "question_id": 45189,
+  "title": "What will be the result of the 2026 Florida Republican primary for the 6th Congressional District?",
+  "question_type": "multiple_choice",
+  "open_time": "2026-08-07T18:00:00Z",
+  "scheduled_close_time": "2026-08-07T21:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "us_politics_florida_republican_primary",
+  "official_resolution_urls": [
+    "https://ballotpedia.org/Florida%27s_6th_Congressional_District_election,_2026_(August_18_Republican_primary",
+    "https://en.wikipedia.org/wiki/Florida"
+  ],
+  "search_queries": [
+    "Florida 6th Congressional District 2026 Republican primary Randy Fine Dan Bilzerian before 2026-08-07",
+    "Florida Politics Dan Bilzerian loans campaign $1M still trails Randy Fine in cash",
+    "Florida 6th Congressional District 2026 Republican primary official results candidate list"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 2 official URL(s) (https://ballotpedia.org/Florida%27s_6th_Congressional_District_election,_2026_(August_18_Republican_primary, https://en.wikipedia.org/wiki/Florida), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: What will be the result of the 2026 Florida Republican primary for the 6th Congressional District?",
+      "url": "https://www.metaculus.com/questions/45040/",
+      "published_at": "2026-08-07T18:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nFlorida Politics: [Dan Bilzerian loans campaign $1M, still trails Randy Fine in cash](https://floridapolitics.com/archives/808186-dan-bilzerian-gives-campaign-1m-still-trails-randy-fine-in-cash/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"abec8f41c5b6bf0f\", \"sheet_id\": \"158\"}}`\n\nResolution Criteria:\nThis question resolves as the result of the [2026 Republican primary](https://ballotpedia.org/Florida%27s_6th_Congressional_District_election,_2026_(August_18_Republican_primary)) in the Florida election for the [6th Congressional District](https://en.wikipedia.org/wiki/Florida's_6th_congressional_district), according to official results or [credible sources](https://www.metaculus.com/faq/#definitions).",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://ballotpedia.org/Florida%27s_6th_Congressional_District_election,_2026_(August_18_Republican_primary",
+          "https://en.wikipedia.org/wiki/Florida"
+        ],
+        "background_urls": [
+          "https://floridapolitics.com/archives/808186-dan-bilzerian-gives-campaign-1m-still-trails-randy-fine-in-cash/"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "us_politics_florida_republican_primary",
+    "official_resolution_urls": [
+      "https://ballotpedia.org/Florida%27s_6th_Congressional_District_election,_2026_(August_18_Republican_primary",
+      "https://en.wikipedia.org/wiki/Florida"
+    ],
+    "key_facts": [
+      "Question asks the result of the 2026 Florida Republican primary for the 6th Congressional District.",
+      "Resolution is based on official results or credible sources for the primary.",
+      "Options categorize Randy Fine's vote share at ≥80%, >70% and <80%, >60% and ≤70%, ≤60%, or Fine loses.",
+      "A cited Florida Politics item says Dan Bilzerian loaned his campaign $1M and still trailed Randy Fine in cash.",
+      "The Ballotpedia URL identifies the primary date as August 18, 2026."
+    ],
+    "baseline_metrics": [
+      "$1,000,000 campaign loan by Dan Bilzerian",
+      "Fine vote-share buckets: ≥80%; >70% and <80%; >60% and ≤70%; ≤60%; or loses"
+    ],
+    "key_dates_and_deadlines": [
+      "open_time: 2026-08-07T18:00:00Z",
+      "scheduled_close_time: 2026-08-07T21:00:00Z",
+      "Primary date identified in official URL: 2026-08-18"
+    ],
+    "resolution_edge_cases": [
+      "Vote-share thresholds are asymmetric at 60%, 70%, and 80%; exact boundary values resolve into the bucket defined by the option text.",
+      "Resolution may rely on official results or credible sources if official certification/results are unavailable.",
+      "Options are multiple-choice with no separate unit or scaling defined."
+    ],
+    "information_gaps": [
+      "Official Ballotpedia and Wikipedia pages were not scraped because live pages lack verified pre-cutoff snapshots under strict no-leakage.",
+      "General news search is disabled without credentials, so no additional verified pre-cutoff reporting or polling is available.",
+      "No verified candidate roster, cash-on-hand totals, polling, or certification schedule beyond the question context was retrieved."
+    ],
+    "compressed_summary": "As of open_time, the only verified context states that the question resolves from official or credible results of the 2026 Florida Republican primary in the 6th Congressional District, with options defined by Randy Fine's vote share or a Fine loss. A cited Florida Politics item says Dan Bilzerian loaned his campaign $1M but still trailed Randy Fine in cash. The Ballotpedia URL identifies the primary as August 18, 2026, while the question window runs from 2026-08-07T18:00:00Z to 2026-08-07T21:00:00Z. Official pages, live news search, and prediction-market anchors were unavailable or unverified pre-cutoff, leaving candidate roster, polling, and full financial figures unverified."
+  },
+  "created_at_utc": "2026-12-24T14:13:55.694734+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1076,
+    "completion_tokens": 1812,
+    "total_tokens": 2888
+  },
+  "compression_latency_seconds": 6.8528,
+  "warnings": []
+}

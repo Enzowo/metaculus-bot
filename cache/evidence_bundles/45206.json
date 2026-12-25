@@ -1,0 +1,143 @@
+{
+  "post_id": 45206,
+  "question_id": 45401,
+  "title": "How many jobs will the U.S. economy add in August 2026?",
+  "question_type": "discrete",
+  "open_time": "2026-08-17T15:00:00Z",
+  "scheduled_close_time": "2026-08-17T18:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "macroeconomics",
+  "official_resolution_urls": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm"
+  ],
+  "search_queries": [
+    "How many jobs will the U.S. economy add in August 2026?"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://www.bls.gov/news.release/empsit.nr0.htm), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 2,
+      "note": "Fetched 2 verified pre-cutoff FRED series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: How many jobs will the U.S. economy add in August 2026?",
+      "url": "https://www.metaculus.com/questions/45206/",
+      "published_at": "2026-08-17T15:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nCNBC: [U.S. economy unexpectedly lost 23,000 jobs in July](https://www.cnbc.com/2026/08/07/jobs-report-july-2026.html)\n\n> Nonfarm payrolls fell by a seasonally adjusted 23,000 for the month, compared with a downwardly revised 20,000 for June. The Dow Jones consensus forecast had been looking for a gain of 83,000.\n> &#x20;\n> At the same time, the unemployment rate slipped to 4.1% as the labor force participation rate fell further to 61.4%, its lowest in more than five years, another indication that fewer Americans were working or looking for jobs.\n\nThe number of U.S. workers on nonfarm payrolls (which according to [FRED](https://fred.stlouisfed.org/series/PAYEMS) excludes proprietors, private household employees, unpaid volunteers, farm employees, and the unincorporated self-employed) has historically been as follows:\n\n<iframe src=\"https://fred.stlouisfed.org/graph/graph-landing.php?g=1X0BJ&width=670&height=475\" scrolling=\"no\" frameborder=\"0\" style=\"overflow:hidden; width:670px; height:525px;\" loading=\"lazy\"></iframe>\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 45196, \"question_id\": 45388}}`\n\nResolution Criteria:\nThis question resolves as the increase in number of employees on nonfarm payrolls, seasonally adjusted, reported by the U.S. Bureau of Labor Statistics at its[ Employment Situation Summary](https://www.bls.gov/news.release/empsit.nr0.htm) for August 2026.\n\nFine Print:\n$9e",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.bls.gov/news.release/empsit.nr0.htm"
+        ],
+        "background_urls": [
+          "https://www.cnbc.com/2026/08/07/jobs-report-july-2026.html",
+          "https://fred.stlouisfed.org/series/PAYEMS",
+          "https://fred.stlouisfed.org/graph/graph-landing.php?g=1X0BJ&width=670&height=475"
+        ]
+      }
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "title": "FRED PAYEMS: US Total Nonfarm Payrolls (Thousands of Persons, Monthly) (<= 2026-08-16)",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2025-07-13&coed=2026-08-16",
+      "published_at": "2026-08-01T00:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Recent pre-cutoff observations: 2026-01-01: 158592 | 2026-02-01: 158436 | 2026-03-01: 158650 | 2026-04-01: 158798 | 2026-05-01: 158861 | 2026-06-01: 158892 | 2026-07-01: 158882 | 2026-08-01: 159068 | Monthly changes: 2026-02-01 MoM=-156000 jobs; 2026-03-01 MoM=+214000 jobs; 2026-04-01 MoM=+148000 jobs; 2026-05-01 MoM=+63000 jobs; 2026-06-01 MoM=+31000 jobs; 2026-07-01 MoM=-10000 jobs; 2026-08-01 MoM=+186000 jobs",
+      "metadata": {
+        "series_id": "PAYEMS",
+        "cutoff_end_date": "2026-08-16"
+      }
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "title": "FRED UNRATE: US Unemployment Rate (%, Monthly) (<= 2026-08-16)",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2025-07-13&coed=2026-08-16",
+      "published_at": "2026-08-01T00:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Recent pre-cutoff observations: 2026-01-01: 4.3 | 2026-02-01: 4.4 | 2026-03-01: 4.3 | 2026-04-01: 4.3 | 2026-05-01: 4.3 | 2026-06-01: 4.2 | 2026-07-01: 4.1 | 2026-08-01: 4.1",
+      "metadata": {
+        "series_id": "UNRATE",
+        "cutoff_end_date": "2026-08-16"
+      }
+    }
+  ],
+  "summary": {
+    "domain": "macroeconomics",
+    "official_resolution_urls": [
+      "https://www.bls.gov/news.release/empsit.nr0.htm"
+    ],
+    "key_facts": [
+      "Description: CNBC: [U.S. economy unexpectedly lost 23,000 jobs in July](https://www.cnbc.com/2026/08/07/jobs-report-july-2026.html)  > Nonfarm payrolls fell by a seasonally adjusted 23,000 for the month, compared with a downwardly revised 20,000 for June. The Dow Jones consensus ",
+      "Recent pre-cutoff observations: 2026-01-01: 158592 | 2026-02-01: 158436 | 2026-03-01: 158650 | 2026-04-01: 158798 | 2026-05-01: 158861 | 2026-06-01: 158892 | 2026-07-01: 158882 | 2026-08-01: 159068 | Monthly changes: 2026-02-01 MoM=-156000 jobs; 2026-03-01 MoM=+214000 jobs; 2026-",
+      "Recent pre-cutoff observations: 2026-01-01: 4.3 | 2026-02-01: 4.4 | 2026-03-01: 4.3 | 2026-04-01: 4.3 | 2026-05-01: 4.3 | 2026-06-01: 4.2 | 2026-07-01: 4.1 | 2026-08-01: 4.1"
+    ],
+    "baseline_metrics": [],
+    "key_dates_and_deadlines": [
+      "open_time=2026-08-17T15:00:00Z",
+      "scheduled_close_time=2026-08-17T18:00:00Z"
+    ],
+    "resolution_edge_cases": [
+      "$9e"
+    ],
+    "information_gaps": [
+      "Identified 1 official URL(s) (https://www.bls.gov/news.release/empsit.nr0.htm), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage.",
+      "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled.",
+      "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    ],
+    "compressed_summary": "CNBC: [U.S. economy unexpectedly lost 23,000 jobs in July](https://www.cnbc.com/2026/08/07/jobs-report-july-2026.html)\n\n> Nonfarm payrolls fell by a seasonally adjusted 23,000 for the month, compared with a downwardly revised 20,000 for June. The Dow Jones consensus forecast had been looking for a gain of 83,000.\n> &#x20;\n> At the same time, the unemployment rate slipped to 4.1% as the labor force participation rate fell further to 61.4%, its lowest in more than five years, another indication that fewer Americans were working or looking for jobs.\n\nThe number of U.S. workers on nonfarm payrolls"
+  },
+  "created_at_utc": "2026-12-24T14:14:04.001364+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1560,
+    "completion_tokens": 2048,
+    "total_tokens": 3608
+  },
+  "compression_latency_seconds": 13.2185,
+  "warnings": [
+    "Evidence compression fell back to deterministic summary extraction."
+  ]
+}

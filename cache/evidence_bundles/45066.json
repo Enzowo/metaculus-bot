@@ -1,0 +1,131 @@
+{
+  "post_id": 45066,
+  "question_id": 45215,
+  "title": "How many seats will the Ädilet party win in the 2026 Kazakh legislative election?",
+  "question_type": "discrete",
+  "open_time": "2026-08-06T07:48:31Z",
+  "scheduled_close_time": "2026-08-06T10:48:31Z",
+  "strict_no_leakage": true,
+  "domain": "Kazakhstan legislative elections",
+  "official_resolution_urls": [
+    "https://www.election.gov.kz/eng/"
+  ],
+  "search_queries": [
+    "site:election.gov.kz/eng 2026 Kurultai election Ädilet party seats",
+    "Kazakhstan Kurultai 2026 election results Ädilet seats before 2026-08-06",
+    "Kazakhstan 2026 Kurultai 145 deputies proportional party-list Ädilet Amanat merger"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://www.election.gov.kz/eng/), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: How many seats will the Ädilet party win in the 2026 Kazakh legislative election?",
+      "url": "https://www.metaculus.com/questions/45066/",
+      "published_at": "2026-08-06T07:48:31+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nOn July 1, 2026, Kazakh President Kassym-Jomart Tokayev signed a decree [scheduling the upcoming elections](https://astanatimes.com/2026/07/kazakhstan-sets-august-23-date-for-kurultai-elections/) for the Kurultai, the unicameral legsilature of Kazakhstan, for August 23. This will be the first elections after the country's [new Constitution took effect](https://astanatimes.com/2026/07/kazakhstans-new-constitution-takes-effect-heres-what-changes/). The Kurultai will consist of 145 deputies elected through a nationwide proportional party-list system.\n\nThe [Ädilet ](https://thediplomat.com/2026/05/what-to-make-of-adilet-kazakhstans-newest-political-party/)[party is newly registered](https://thediplomat.com/2026/05/what-to-make-of-adilet-kazakhstans-newest-political-party/) and led by Aibek Dadebay, former head of President Tokayev's administration. The party's name means \"justice\" in Kazakh. In June, Kazakhstan's ruling party, [Amanat, merged with Ädilet](https://astanatimes.com/2026/06/kazakhstans-amanat-party-approves-merger-with-adilet/). Although [seven parties have registered](https://astanatimes.com/2026/07/kazakhstan-approves-election-timeline-for-kurultai-vote-seven-parties-cleared-to-participate/), it is expected that [the Ädilet party will gain a majority of seats](https://thediplomat.com/2026/06/with-amanat-merger-adilet-is-on-track-to-be-kazakhstans-next-ruling-party/), being seen as a \"fresh political wave by an uncritical press\", and as the one that supports the president.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 44920, \"question_id\": 45069}}`\n\nResolution Criteria:\nThis question will resolve to the total number of seats the Ädilet party win in the 2026 Kazakh legislative election, according to [The Central Election Commission of the Republic of Kazakhstan](https://www.election.gov.kz/eng/).\n\nFine Print:\nIf the 2026 Kazakh legislative election is not held before September 1, 2026, this question will be annulled.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/44920) which opened on 2026-08-04 10:48:31. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.election.gov.kz/eng/"
+        ],
+        "background_urls": [
+          "https://astanatimes.com/2026/07/kazakhstan-sets-august-23-date-for-kurultai-elections/",
+          "https://astanatimes.com/2026/07/kazakhstans-new-constitution-takes-effect-heres-what-changes/",
+          "https://thediplomat.com/2026/05/what-to-make-of-adilet-kazakhstans-newest-political-party/",
+          "https://astanatimes.com/2026/06/kazakhstans-amanat-party-approves-merger-with-adilet/",
+          "https://astanatimes.com/2026/07/kazakhstan-approves-election-timeline-for-kurultai-vote-seven-parties-cleared-to-participate/",
+          "https://thediplomat.com/2026/06/with-amanat-merger-adilet-is-on-track-to-be-kazakhstans-next-ruling-party/"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "Kazakhstan legislative elections",
+    "official_resolution_urls": [
+      "https://www.election.gov.kz/eng/"
+    ],
+    "key_facts": [
+      "On July 1, 2026, President Kassym-Jomart Tokayev signed a decree scheduling Kurultai elections for August 23, 2026.",
+      "This is the first election after Kazakhstan's new Constitution took effect; the unicameral Kurultai has 145 deputies elected by nationwide proportional party-list.",
+      "Ädilet is newly registered, led by Aibek Dadebay, former head of Tokayev's administration; its name means 'justice' in Kazakh.",
+      "In June 2026, ruling party Amanat merged with Ädilet.",
+      "Seven parties were registered/cleared to participate; embedded context says Ädilet is expected to gain a majority and is seen as president-supporting.",
+      "The official resolution page identified is Kazakhstan's election commission site at election.gov.kz/eng."
+    ],
+    "baseline_metrics": [
+      "Kurultai seats: 145 deputies",
+      "Registered parties: 7",
+      "Scaling bounds: min=49.5, max=145.5; lower bound open, upper bound closed",
+      "Question type: discrete seats"
+    ],
+    "key_dates_and_deadlines": [
+      "2026-07-01: decree signed scheduling Kurultai elections",
+      "2026-06: Amanat approved merger with Ädilet",
+      "2026-08-23: scheduled Kurultai election date",
+      "2026-08-06T07:48:31Z to 2026-08-06T10:48:31Z: question open/close window"
+    ],
+    "resolution_edge_cases": [
+      "Unit is seats; the question is discrete with null options and scaling min=49.5, max=145.5, open lower bound and closed upper bound.",
+      "Kurultai has 145 seats; party-seat attribution could be affected by the Amanat-Ädilet merger.",
+      "The election occurs after the new Constitution took effect, so historical seat comparisons may not be directly equivalent.",
+      "Official resolution URL is identified, but live scraping is unverified relative to the cutoff."
+    ],
+    "information_gaps": [
+      "No verified pre-cutoff polling or seat projection beyond the contextual expectation that Ädilet will gain a majority.",
+      "No official election results are available before the scheduled August 23, 2026 vote.",
+      "General news search, prediction-market anchors, and live official-page scraping are unavailable or unverified under strict no-leakage."
+    ],
+    "compressed_summary": "As of 2026-08-06T07:48:31Z, verified context states that Kazakhstan's Kurultai election is scheduled for August 23, 2026, with 145 deputies elected by nationwide proportional party-list. Ädilet is newly registered, led by Aibek Dadebay, and merged with ruling party Amanat in June 2026. Seven parties are cleared to participate, and embedded context notes an expectation that Ädilet will gain a majority. No verified post-cutoff or live election results are available before the scheduled vote."
+  },
+  "created_at_utc": "2026-12-24T14:13:51.584587+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1183,
+    "completion_tokens": 1923,
+    "total_tokens": 3106
+  },
+  "compression_latency_seconds": 7.0718,
+  "warnings": []
+}

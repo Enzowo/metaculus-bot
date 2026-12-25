@@ -1,0 +1,118 @@
+{
+  "post_id": 45180,
+  "question_id": 45373,
+  "title": "Will Suge Knight testify in the Duane \"Keffe D\" Davis murder trial on or before September 11, 2026?",
+  "question_type": "binary",
+  "open_time": "2026-08-18T15:00:00Z",
+  "scheduled_close_time": "2026-08-18T18:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "legal_criminal_trial_witness_testimony",
+  "official_resolution_urls": [],
+  "search_queries": [
+    "Suge Knight testify Keffe D Davis Tupac murder trial before:2026-08-18",
+    "Duane Keffe D Davis trial witness list Suge Knight August 2026",
+    "Suge Knight remote testimony Nevada court Keffe D Davis trial before:2026-08-18"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "No external official resolution URL detected in criteria/fine_print."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: Will Suge Knight testify in the Duane \"Keffe D\" Davis murder trial on or before September 11, 2026?",
+      "url": "https://www.metaculus.com/questions/45180/",
+      "published_at": "2026-08-18T15:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nDuane \"Keffe D\" Davis, 63, is charged with one count of murder with a deadly weapon (with a gang enhancement) in the September 1996 drive-by shooting death of rapper Tupac Shakur near the Las Vegas Strip. His trial in Clark County District Court before Judge Carli Kierny began jury selection on August 10, 2026, and is expected to last roughly four to five weeks, placing witness testimony through mid-September 2026.\n\nMarion \"Suge\" Knight, the former head of Death Row Records, was driving the BMW in which Shakur was a passenger and was wounded in the attack, making him the only other surviving eyewitness from the vehicles involved. Knight is currently serving a 28-year sentence in California for a 2015 voluntary manslaughter conviction. He appears on the prosecution's witness list (a document naming nearly 200 potential witnesses, of whom prosecutors expect to call roughly 35-45), and multiple outlets describe him as \"expected to testify.\"\n\nHowever, Knight has repeatedly and publicly stated he will not testify, telling TMZ in 2023 \"1000% I wouldn't go\" and later telling ABC News \"Leave me out of it... This trial has nothing to do with me.\" Nevada law permits remote video testimony subject to the judge's approval, and motions for remote testimony have been filed for other out-of-state witnesses. Whether prosecutors or the defense will actually call Knight, and whether an incarcerated, openly hostile eyewitness will be compelled to and does take the stand, remains genuinely uncertain as the trial proceeds.\n\n`{\"format\":\"llm_question\",\"info\":{\"sdk_version\":\"0.5.2\",\"rating\":{\"quality\":4,\"ambiguity\":3,\"resolvability\":4,\"passes\":true}},\"unique_id\":\"4dea3da1-6b7c-4f3e-a509-ee4937c7eb05\"}`\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"1cf748cd1e4efc6f\", \"sheet_id\": \"173\"}}`\n\nResolution Criteria:\nThis question resolves YES if, at any point during the trial of Duane \"Keffe D\" Davis in Clark County District Court (Las Vegas, Nevada) for the 1996 murder of Tupac Shakur, Marion \"Suge\" Knight is sworn in and gives witness testimony (whether in person in the courtroom or remotely via video link), based on his status as reported as of the resolution date by trial coverage from a wire service (e.g., the Associated Press) or other [credible sources](https://www.metaculus.com/faq/#definitions). It resolves NO if, as of 23:59 US Pacific Time on September 11, 2026, Knight has not given any such testimony, including cases where he was never called, refused, invoked a privilege before testifying, or the trial concluded or was continued without his testimony.\n\nFine Print:\n\"Give witness testimony\" means being sworn as a witness and answering at least one substantive question on the record before the court; a witness who takes the stand and testifies counts even if that testimony is brief or he declines to answer some questions. Pre-trial depositions, written statements, or being merely named on a witness list do not count. If reporting is unclear on whether he was actually sworn and testified, the question resolves NO.",
+      "metadata": {
+        "official_resolution_urls": [],
+        "background_urls": []
+      }
+    }
+  ],
+  "summary": {
+    "domain": "legal_criminal_trial_witness_testimony",
+    "official_resolution_urls": [],
+    "key_facts": [
+      "Duane \"Keffe D\" Davis, 63, is charged with one count of murder with a deadly weapon with a gang enhancement in the September 1996 drive-by shooting death of Tupac Shakur near the Las Vegas Strip.",
+      "Davis's Clark County District Court trial before Judge Carli Kierny began jury selection on August 10, 2026, and is expected to last roughly four to five weeks, with witness testimony through mid-September 2026.",
+      "Marion \"Suge\" Knight was driving the BMW in which Shakur was a passenger and was wounded; he is described as the only other surviving eyewitness from the vehicles involved.",
+      "Knight is serving a 28-year California sentence for a 2015 voluntary manslaughter conviction and appears on the prosecution's witness list of nearly 200 potential witnesses, with prosecutors expected to call roughly 35-45.",
+      "Multiple outlets describe Knight as \"expected to testify,\" but he has publicly said he will not testify, including telling TMZ in 2023 \"1000% I wouldn't go\" and later telling ABC News \"Leave me out of it... This trial has nothing to do with me.\"",
+      "Nevada law permits remote video testimony subject to the judge's approval, and motions for remote testimony have been filed for other out-of-state witnesses."
+    ],
+    "baseline_metrics": [
+      "Davis age: 63",
+      "Knight sentence: 28 years",
+      "Prosecution witness list: nearly 200 potential witnesses; roughly 35-45 expected to be called",
+      "Expected trial duration: roughly 4-5 weeks from August 10, 2026"
+    ],
+    "key_dates_and_deadlines": [
+      "2026-08-10: jury selection began in Clark County District Court",
+      "2026-08-18T15:00:00Z: question open_time",
+      "2026-08-18T18:00:00Z: scheduled_close_time",
+      "2026-09-11: resolution deadline for whether Knight testifies on or before this date"
+    ],
+    "resolution_edge_cases": [
+      "Resolution depends on Knight actually testifying, not merely being named on the witness list or described by outlets as expected to testify.",
+      "Remote video testimony may qualify if approved by the judge; the context does not state whether such approval would count differently from in-person testimony.",
+      "Whether prosecutors or the defense will call Knight, and whether an incarcerated, openly hostile witness can be compelled to testify, remains uncertain.",
+      "The expected trial schedule places witness testimony through mid-September 2026, so the September 11 deadline may fall near the end of the testimony window."
+    ],
+    "information_gaps": [
+      "No verified pre-cutoff court order, subpoena, or judge's ruling establishing whether Knight will be compelled to testify or allowed to testify remotely.",
+      "No verified pre-cutoff confirmation of whether prosecutors or the defense have decided to call Knight.",
+      "Generic news searches and prediction-market anchoring were unavailable, so no external pre-cutoff reporting beyond the supplied context was verified."
+    ],
+    "compressed_summary": "As of the August 18, 2026 open time, Duane \"Keffe D\" Davis's Tupac Shakur murder trial had begun jury selection on August 10, 2026, and was expected to run roughly four to five weeks with testimony through mid-September. Suge Knight, the only other surviving eyewitness from the vehicles, appeared on a prosecution witness list of nearly 200 potential witnesses and was described by multiple outlets as expected to testify, but he had repeatedly and publicly refused to testify. Nevada permits remote video testimony with judicial approval, but it remained unverified whether prosecutors or the defense would call Knight, whether he could be compelled, or whether he would actually take the stand on or before September 11, 2026."
+  },
+  "created_at_utc": "2026-12-24T14:13:36.326195+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1047,
+    "completion_tokens": 1085,
+    "total_tokens": 2132
+  },
+  "compression_latency_seconds": 4.332,
+  "warnings": []
+}

@@ -1,0 +1,123 @@
+{
+  "post_id": 45179,
+  "question_id": 45372,
+  "title": "Will Brazil's Chamber of Deputies have approved PL 3481/2026 in a plenary floor vote as of September 10, 2026?",
+  "question_type": "binary",
+  "open_time": "2026-08-18T09:00:00Z",
+  "scheduled_close_time": "2026-08-18T12:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "brazil_legislative_process",
+  "official_resolution_urls": [
+    "https://www.camara.leg.br/busca-portal?contextoBusca=BuscaProposicoes&pagina=1&order=relevancia&abaEspecifica=true&q=PL+3481%2F2026"
+  ],
+  "search_queries": [
+    "site:camara.leg.br PL 3481/2026 Câmara dos Deputados plenário votação",
+    "PL 3481/2026 regime de urgência ordem do dia Hugo Motta",
+    "Câmara dos Deputados esforço concentrado setembro 2026 PL 3481/2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://www.camara.leg.br/busca-portal?contextoBusca=BuscaProposicoes&pagina=1&order=relevancia&abaEspecifica=true&q=PL+3481%2F2026), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: Will Brazil's Chamber of Deputies have approved PL 3481/2026 in a plenary floor vote as of September 10, 2026?",
+      "url": "https://www.metaculus.com/questions/45179/",
+      "published_at": "2026-08-18T09:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nBrazil is scheduled to host the 2027 FIFA Women's World Cup from June 24 to July 25, 2027. The event's enabling statute, Lei nº 15.421/2026 (the \"Lei Geral da Copa do Mundo Feminina de 2027\"), took effect in June 2026. Its Article 67 requires all public and private basic-education systems nationwide to adjust their 2027 school calendars so that mid-year vacations coincide with the entire tournament period, effectively mandating a roughly 30-day school recess in June-July 2027 for every municipality, including those far from the eight host cities.\n\nThe mandate drew criticism because it overrides local school-calendar autonomy and conflicts with the standard 200-teaching-day requirement of Brazil's education-guidelines law (LDB). In response, Deputy Any Ortiz (PP-RS) introduced PL 3481/2026 (registered July 6, 2026) to amend Art. 67 so that aligning the school calendar with the World Cup becomes optional rather than compulsory. A separate proposal by Deputy Adriana Ventura (Novo-SP) would delete the clause entirely.\n\nAs of early August 2026, PL 3481/2026 had its urgency regime (regime de urgência) approved, which allows it to go directly to the plenary floor without passing through the merit committees, but the full plenary had not yet voted on the bill's substance. Whether it reaches a floor vote depends on Chamber President Hugo Motta (Republicanos-PB) placing it on the ordem do dia. The Chamber scheduled concentrated-effort weeks (esforço concentrado) in early September 2026, but announced priorities centered on the fuels bill (PLP 114/2026), a misogyny-criminalization bill, and the \"taxa das blusinhas\" provisional measure, with leaders signaling a preference to vote only \"consensus\" items. The Ministry of Education has indicated the recess issue would also be examined by the National Education Council (CNE), which in 2014 prioritized the 200-teaching-day rule over tournament-related calendar mandates.\"\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"0290b36df0e530fa\", \"sheet_id\": \"170\"}}`\n\nResolution Criteria:\nThis question resolves YES if, as of midnight Brasília time (BRT, UTC-3) on September 10, 2026, the official legislative history (tramitação) of Projeto de Lei nº 3481/2026 records that the plenary (Plenário) of Brazil's Câmara dos Deputados has approved (\"aprovado\"/\"aprovação\") the main text of the bill in a floor vote. It resolves NO if no such plenary approval is recorded as of that moment. Resolution is determined from the bill's official record on the Câmara dos Deputados website, reached via the proposition search at https://www.camara.leg.br/busca-portal?contextoBusca=BuscaProposicoes&pagina=1&order=relevancia&abaEspecifica=true&q=PL%203481/2026 (open the PL 3481/2026 result and read its \"Tramitação\" tab), or from reporting by [credible sources](https://www.metaculus.com/faq/#definitions). PL 3481/2026, authored by Deputy Any Ortiz (PP-RS), amends Art. 67 of Lei nº 15.421/2026 to make the World Cup school-calendar recess optional rather than mandatory.\n\nFine Print:\nOnly a vote by the full plenary (Plenário) of the Chamber of Deputies counts; a vote in a committee (comissão) does not. Approval of the urgency regime (\"regime de urgência\") or of procedural motions does not count. Only approval of the substantive main text (including approval in an amended or substitute/substitutivo form recorded as approved by the plenary) counts. Approval by the Senado Federal and presidential sanction are not required and do not affect resolution.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.camara.leg.br/busca-portal?contextoBusca=BuscaProposicoes&pagina=1&order=relevancia&abaEspecifica=true&q=PL+3481%2F2026"
+        ],
+        "background_urls": []
+      }
+    }
+  ],
+  "summary": {
+    "domain": "brazil_legislative_process",
+    "official_resolution_urls": [
+      "https://www.camara.leg.br/busca-portal?contextoBusca=BuscaProposicoes&pagina=1&order=relevancia&abaEspecifica=true&q=PL+3481%2F2026"
+    ],
+    "key_facts": [
+      "PL 3481/2026 was introduced by Deputy Any Ortiz (PP-RS) and registered on July 6, 2026; it would amend Article 67 of Lei nº 15.421/2026 to make school-calendar alignment with the 2027 FIFA Women's World Cup optional rather than compulsory.",
+      "Lei nº 15.421/2026 took effect in June 2026 and requires public and private basic-education systems nationwide to adjust 2027 calendars so mid-year vacations coincide with the tournament period, creating a roughly 30-day June-July 2027 recess.",
+      "The mandate conflicts with local school-calendar autonomy and Brazil's LDB standard of 200 teaching days; a separate proposal by Deputy Adriana Ventura (Novo-SP) would delete the clause entirely.",
+      "As of early August 2026, PL 3481/2026 had its urgency regime approved, allowing direct plenary consideration without merit committees, but the full plenary had not voted on the bill's substance.",
+      "Whether the bill reaches a floor vote depends on Chamber President Hugo Motta (Republicanos-PB) placing it on the ordem do dia; early September 2026 concentrated-effort weeks were scheduled, but announced priorities centered on other bills."
+    ],
+    "baseline_metrics": [
+      "PL 3481/2026 registered July 6, 2026; urgency regime approved as of early August 2026.",
+      "2027 FIFA Women's World Cup scheduled June 24-July 25, 2027, across eight host cities.",
+      "Article 67 mandates a roughly 30-day school recess in June-July 2027.",
+      "LDB standard requirement: 200 teaching days."
+    ],
+    "key_dates_and_deadlines": [
+      "Question open_time: 2026-08-18T09:00:00Z; scheduled_close_time: 2026-08-18T12:00:00Z.",
+      "Resolution date: as of September 10, 2026.",
+      "PL 3481/2026 registered July 6, 2026.",
+      "Chamber concentrated-effort weeks scheduled for early September 2026."
+    ],
+    "resolution_edge_cases": [
+      "Resolution requires approval of PL 3481/2026 in a full plenary floor vote on the bill's substance, not merely approval of its urgency regime.",
+      "Urgency approval permits direct plenary consideration but is not equivalent to substantive approval.",
+      "Floor consideration depends on the Chamber President placing the item on the ordem do dia; no confirmed placement is stated in the verified context.",
+      "The question is evaluated as of September 10, 2026, after the August 18, 2026 information cutoff."
+    ],
+    "information_gaps": [
+      "Official Camara resolution page was not scraped because live retrieval was marked unverified_time_cutoff and disabled.",
+      "General news search was disabled due to missing credentials, so no independent pre-cutoff news confirmation was available.",
+      "Verified context does not confirm whether PL 3481/2026 was placed on the ordem do dia or voted by the plenary before the cutoff; the announced priority list is truncated."
+    ],
+    "compressed_summary": "As of the August 18, 2026 cutoff, PL 3481/2026 had been registered on July 6, 2026 and had received urgency approval by early August, allowing direct plenary consideration. The bill would make optional the Article 67 school-calendar alignment requirement of Lei nº 15.421/2026 for the 2027 FIFA Women's World Cup, replacing a nationwide roughly 30-day June-July recess that conflicts with local calendar autonomy and the LDB's 200-teaching-day standard. The full plenary had not yet voted on the substance, and floor action depended on Chamber President Hugo Motta placing the bill on the ordem do dia. Early September 2026 concentrated-effort weeks were scheduled, but verified context does not confirm scheduling or approval of PL 3481/2026 by the September 10 resolution date."
+  },
+  "created_at_utc": "2026-12-24T14:13:38.376534+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1209,
+    "completion_tokens": 1717,
+    "total_tokens": 2926
+  },
+  "compression_latency_seconds": 6.3821,
+  "warnings": []
+}

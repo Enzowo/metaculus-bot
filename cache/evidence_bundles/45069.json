@@ -1,0 +1,124 @@
+{
+  "post_id": 45069,
+  "question_id": 45218,
+  "title": "How many active US drilling rigs will there be for the week ending August 28, 2026?",
+  "question_type": "discrete",
+  "open_time": "2026-08-13T06:00:00Z",
+  "scheduled_close_time": "2026-08-13T09:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "energy_commodities",
+  "official_resolution_urls": [
+    "https://rigcount.bakerhughes.com/na-rig-count"
+  ],
+  "search_queries": [
+    "Baker Hughes US total rig count week ending August 7 2026",
+    "Baker Hughes North America rig count weekly US total July 2026",
+    "US active drilling rigs Baker Hughes total count before August 13 2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://rigcount.bakerhughes.com/na-rig-count), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: How many active US drilling rigs will there be for the week ending August 28, 2026?",
+      "url": "https://www.metaculus.com/questions/45069/",
+      "published_at": "2026-08-13T06:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nBaker Hughes, with its roots in the Hughes Tool Company founded in 1908 by the father of aviator and business mogul Howard Hughes Jr., has [issued](https://rigcount.bakerhughes.com/)  rig counts figures to the oil & gas industry since 1944, typically on Fridays. The recent history of weekly rig count numbers may be found at[ this location](https://www.investing.com/economic-calendar/u.s.-baker-hughes-total-rig-count-1810).&#x20;\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 45022, \"question_id\": 45175}}`\n\nResolution Criteria:\nThis question resolves as the total count of active US drilling rigs for the week ending August 28, 2026, according to the [Baker Hughes North America Rig Count](https://rigcount.bakerhughes.com/na-rig-count). Specifically, it resolves based on the number listed as the United States Total. This is the number of active drilling rigs and includes the total of those classified as gas, oil and miscellaneous, in every US location including inland waters, land and offshore.\n\nFine Print:\nIf Baker Hughes changes its weeks, then the report encompassing the week-ending date mentioned above will be used.\n\nPlease note that the question resolves based on the number presented by the resolution source regardless of any changes in methodology.&#x20;\n\nIf no report for the week mentioned above is released before September 5, 2026, the question resolves using the most recent report encompassing the most recent day after the launch of this question.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/45022) which opened on 2026-08-04 09:00:00. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://rigcount.bakerhughes.com/na-rig-count"
+        ],
+        "background_urls": [
+          "https://rigcount.bakerhughes.com/",
+          "https://www.investing.com/economic-calendar/u.s.-baker-hughes-total-rig-count-1810"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "energy_commodities",
+    "official_resolution_urls": [
+      "https://rigcount.bakerhughes.com/na-rig-count"
+    ],
+    "key_facts": [
+      "Resolution uses the Baker Hughes North America Rig Count, specifically the United States Total.",
+      "The count includes active drilling rigs classified as gas, oil, and miscellaneous across all US locations: inland waters, land, and offshore.",
+      "Baker Hughes has issued rig count figures since 1944 and typically releases them on Fridays.",
+      "Only the question-embedded context and resolution criteria were verified pre-cutoff; no specific recent US total rig count value was supplied."
+    ],
+    "baseline_metrics": [
+      "Scaling bounds: min=559.5, max=630.5; lower and upper bounds are open.",
+      "Baker Hughes rig count publication history begins in 1944; typical release day is Friday.",
+      "No verified numeric historical US total rig count is included in the pre-cutoff evidence."
+    ],
+    "key_dates_and_deadlines": [
+      "Open time: 2026-08-13T06:00:00Z.",
+      "Scheduled close time: 2026-08-13T09:00:00Z.",
+      "Target reporting week ends: 2026-08-28.",
+      "Fallback deadline: if no report for the target week is released before 2026-09-05, use the most recent report encompassing the most recent day after question launch."
+    ],
+    "resolution_edge_cases": [
+      "Resolve on the Baker Hughes United States Total regardless of methodology changes.",
+      "If Baker Hughes changes its reporting weeks, use the report encompassing August 28, 2026.",
+      "The metric includes oil, gas, and miscellaneous rigs across inland waters, land, and offshore.",
+      "The scaled interval excludes its endpoints: strictly above 559.5 and below 630.5."
+    ],
+    "information_gaps": [
+      "The official Baker Hughes resolution page was not scraped because live retrieval is marked unverified relative to the time cutoff.",
+      "General news search was disabled due to missing credentials and cutoff-verification limits.",
+      "No verified pre-cutoff historical or latest-week US total rig count was available to establish a numeric baseline."
+    ],
+    "compressed_summary": "The only verified pre-cutoff evidence is the question context and resolution rules. The question will resolve to the Baker Hughes United States Total active drilling rig count for the week ending August 28, 2026, including oil, gas, and miscellaneous rigs across inland waters, land, and offshore. Baker Hughes typically publishes weekly counts on Fridays and has done so since 1944, but no actual recent rig count value was available in the verified pre-cutoff evidence. A fallback applies if no report for the target week is released before September 5, 2026."
+  },
+  "created_at_utc": "2026-12-24T14:13:49.047463+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1105,
+    "completion_tokens": 1443,
+    "total_tokens": 2548
+  },
+  "compression_latency_seconds": 5.4852,
+  "warnings": []
+}

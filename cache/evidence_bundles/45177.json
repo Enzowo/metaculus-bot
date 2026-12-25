@@ -1,0 +1,114 @@
+{
+  "post_id": 45177,
+  "question_id": 45370,
+  "title": "Will United Airlines operate a nonstop Newark-Tel Aviv flight on September 8 or 9, 2026?",
+  "question_type": "binary",
+  "open_time": "2026-08-17T09:00:00Z",
+  "scheduled_close_time": "2026-08-17T12:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "aviation_operations",
+  "official_resolution_urls": [],
+  "search_queries": [
+    "United Airlines Newark Tel Aviv nonstop schedule as of August 17 2026",
+    "UA EWR TLV Tel Aviv service suspension or resumption before 2026-08-17",
+    "United Airlines Tel Aviv flights September 8 9 2026 schedule announced before August 17 2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "No external official resolution URL detected in criteria/fine_print."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: Will United Airlines operate a nonstop Newark-Tel Aviv flight on September 8 or 9, 2026?",
+      "url": "https://www.metaculus.com/questions/45177/",
+      "published_at": "2026-08-17T09:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nFollowing the outbreak of the Israel-Hamas war in October 2023 and subsequent regional escalations, most U.S. carriers including United repeatedly suspended nonstop service to Tel Aviv's Ben Gurion Airport.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"d87b37ae5ddf4c11\", \"sheet_id\": \"169\"}}`\n\nResolution Criteria:\nThis question resolves YES if United Airlines (UA) operates at least one nonstop scheduled passenger flight departing Newark Liberty International Airport (EWR) bound for Ben Gurion Airport (TLV) that actually takes off on either September 8, 2026 or September 9, 2026 (Newark local calendar date, US Eastern Time).\n\nFine Print:\nA flight \"operates\" if a nonstop United flight takes off from EWR and then next lands at TLV. The flight must be both marketed and operated by UA and use a UA flight number. Thus, codeshare flights operated by another airline, connecting or one-stop itineraries, and ferry, positioning, or diverted flights do not count. \n\nCredible sources such as FlightAware or Flightradar24 will be used to determine whether the flight operated.",
+      "metadata": {
+        "official_resolution_urls": [],
+        "background_urls": []
+      }
+    }
+  ],
+  "summary": {
+    "domain": "aviation_operations",
+    "official_resolution_urls": [],
+    "key_facts": [
+      "The question resolves YES if United Airlines operates at least one nonstop scheduled passenger flight from Newark Liberty International Airport (EWR) to Ben Gurion Airport (TLV) that takes off on either September 8 or September 9, 2026, using Newark local calendar date/US Eastern Time.",
+      "Context states that following the October 2023 outbreak of the Israel-Hamas war and subsequent regional escalations, most U.S. carriers including United repeatedly suspended nonstop service to Tel Aviv.",
+      "A qualifying flight must be nonstop from EWR and next land at TLV, and must be both marketed and operated by United with a United flight number.",
+      "Codeshare flights operated by another airline, connecting or one-stop itineraries, ferry, positioning, or diverted flights do not count.",
+      "Credible sources such as FlightAware or Flightradar24 will be used to determine whether the flight operated."
+    ],
+    "baseline_metrics": [
+      "Historical baseline: most U.S. carriers including United repeatedly suspended nonstop Tel Aviv service after October 2023."
+    ],
+    "key_dates_and_deadlines": [
+      "open_time: 2026-08-17T09:00:00Z",
+      "scheduled_close_time: 2026-08-17T12:00:00Z",
+      "Target operation dates: September 8, 2026 and September 9, 2026, Newark local calendar date/US Eastern Time",
+      "Historical context start: October 2023 Israel-Hamas war and subsequent regional escalations"
+    ],
+    "resolution_edge_cases": [
+      "Flight must depart EWR and next land at TLV; connecting or one-stop itineraries do not qualify.",
+      "Flight must be marketed and operated by United with a UA flight number; codeshares operated by another airline do not qualify.",
+      "Ferry, positioning, or diverted flights do not qualify.",
+      "Departure date is evaluated by Newark local calendar date/US Eastern Time, not UTC or Tel Aviv time."
+    ],
+    "information_gaps": [
+      "No verified pre-cutoff schedule, booking, or flight-status evidence is provided showing whether United will operate EWR-TLV nonstop service on September 8 or 9, 2026.",
+      "No official resolution URL was detected in the criteria or fine print.",
+      "General news search is disabled due to missing credentials, and prediction-market anchors are skipped as unverified for historical pre-cutoff snapshots."
+    ],
+    "compressed_summary": "As of open_time, the only verified item is the question-embedded context, which defines the resolution criteria and notes repeated suspensions of United nonstop Tel Aviv service after October 2023. The criteria require a UA-marketed and UA-operated nonstop EWR-to-TLV passenger flight taking off on September 8 or 9, 2026, Newark local time, with codeshares and non-direct itineraries excluded. No verified pre-cutoff schedule, booking, or flight-status evidence is provided, and external news, official-resolution, and prediction-market sources are unavailable or unverified."
+  },
+  "created_at_utc": "2026-12-24T14:13:38.675775+00:00",
+  "compression_usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 1738,
+    "total_tokens": 2680
+  },
+  "compression_latency_seconds": 6.681,
+  "warnings": []
+}

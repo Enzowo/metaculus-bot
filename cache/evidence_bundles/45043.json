@@ -1,0 +1,126 @@
+{
+  "post_id": 45043,
+  "question_id": 45192,
+  "title": "What state will have the lowest temperature on August 31, 2026?",
+  "question_type": "multiple_choice",
+  "open_time": "2026-08-10T18:00:00Z",
+  "scheduled_close_time": "2026-08-10T21:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "weather_climate",
+  "official_resolution_urls": [
+    "https://www.ogimet.com/ranking.phtml.en",
+    "https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send"
+  ],
+  "search_queries": [
+    "site:ogimet.com/cgi-bin/gsynext \"United S\" \"ano=2025\" \"mes=08\" \"day=31\" \"hora=23\"",
+    "site:ogimet.com/cgi-bin/gsynext \"United S\" \"ano=2024\" \"mes=08\" \"day=31\" \"hora=23\"",
+    "NOAA Gulkana Airport Alaska August 31 minimum temperature climatology"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 2 official URL(s) (https://www.ogimet.com/ranking.phtml.en, https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: What state will have the lowest temperature on August 31, 2026?",
+      "url": "https://www.metaculus.com/questions/45043/",
+      "published_at": "2026-08-10T18:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nOn August 31, 2025, the coldest temperature recorded in the USA was [reported](https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2025&mes=08&day=31&hora=23&Send=send) at 0.0 Celsius degrees, at Gulkana Airport in Alaska.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"0b0cee6b996d6dfd\", \"sheet_id\": \"156\"}}`\n\nResolution Criteria:\nThis question resolves as the state with the weather station recording the lowest minimum temperature in the United States according to [Ogimet](https://www.ogimet.com/ranking.phtml.en) on August 31, 2026. A state other than the ones listed resolves as Other.\n\nFine Print:\nEnsure hour is set to 23. \n\nFor example on May 31, 2026, the weather station that recorded the lowest minimum temperature [was](https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send) Mount Washington in New Hampshire. \n\nIn the event of multiple weather stations from multiple states having the same lowest temperature, the question resolves to the one with the most weather stations recording that temperature. In the event of a tie, the question resolves to the state appearing as its own named option or the state that appears first alphabetically,",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.ogimet.com/ranking.phtml.en",
+          "https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send"
+        ],
+        "background_urls": [
+          "https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2025&mes=08&day=31&hora=23&Send=send"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "weather_climate",
+    "official_resolution_urls": [
+      "https://www.ogimet.com/ranking.phtml.en",
+      "https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send"
+    ],
+    "key_facts": [
+      "The question asks which U.S. state records the lowest minimum temperature on August 31, 2026, according to Ogimet, with the query hour set to 23.",
+      "On August 31, 2025, the coldest U.S. temperature was reported as 0.0 Celsius at Gulkana Airport in Alaska.",
+      "On May 31, 2026, the lowest-minimum-temperature station was Mount Washington in New Hampshire.",
+      "Listed options are Alaska, Colorado, Minnesota, Nevada, New Hampshire, and Other; a state not listed resolves as Other.",
+      "Ogimet is the specified official resolution source."
+    ],
+    "baseline_metrics": [
+      "0.0 Celsius on 2025-08-31 at Gulkana Airport, Alaska",
+      "Ogimet query parameter hour=23",
+      "Results ranked 10 for United States"
+    ],
+    "key_dates_and_deadlines": [
+      "Question window opens 2026-08-10T18:00:00Z and closes 2026-08-10T21:00:00Z.",
+      "Resolution date: 2026-08-31.",
+      "Ogimet query must use hour=23."
+    ],
+    "resolution_edge_cases": [
+      "If multiple stations from multiple states share the lowest temperature, the state with the most stations recording that temperature resolves the question.",
+      "If still tied, the state appearing as its own named option or the state appearing first alphabetically resolves the question.",
+      "A state other than the listed options resolves as Other.",
+      "The minimum temperature must be taken from the Ogimet query with hour set to 23."
+    ],
+    "information_gaps": [
+      "The official Ogimet pages were not scraped because live page access was marked unverified_time_cutoff.",
+      "General news/search and prediction-market anchor sources were unavailable or disabled under strict_no_leakage.",
+      "No verified pre-cutoff station-level climate baseline beyond the supplied 2025 and May 2026 examples was retrieved."
+    ],
+    "compressed_summary": "As of the 2026-08-10 open time, the verified context specifies that the question resolves on August 31, 2026 using Ogimet's United States lowest-minimum-temperature ranking with hour=23. The only supplied historical baseline is August 31, 2025, when Gulkana Airport in Alaska recorded 0.0 Celsius, plus a May 31, 2026 example showing Mount Washington in New Hampshire as the lowest station. Unlisted states resolve as Other, and ties are broken first by the number of stations recording the lowest temperature and then by named-option/alphabetical order. Live official-source and external-search verification was unavailable under the pre-cutoff leakage controls."
+  },
+  "created_at_utc": "2026-12-24T14:13:56.131888+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1181,
+    "completion_tokens": 1634,
+    "total_tokens": 2815
+  },
+  "compression_latency_seconds": 10.7336,
+  "warnings": []
+}

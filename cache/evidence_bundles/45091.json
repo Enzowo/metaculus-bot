@@ -1,0 +1,127 @@
+{
+  "post_id": 45091,
+  "question_id": 45241,
+  "title": "How much will Spider-Man: Brand New Day gross domestically before August 31, 2026?",
+  "question_type": "numeric",
+  "open_time": "2026-08-09T14:00:00Z",
+  "scheduled_close_time": "2026-08-09T17:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "film_box_office",
+  "official_resolution_urls": [
+    "https://www.boxofficemojo.com/release/rl2299756545/"
+  ],
+  "search_queries": [
+    "Spider-Man: Brand New Day domestic daily box office August 2026 before 2026-08-09",
+    "Spider-Man: Brand New Day domestic cumulative gross first week August 2026",
+    "site:boxofficemojo.com Spider-Man Brand New Day daily domestic gross through August 6 2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://www.boxofficemojo.com/release/rl2299756545/), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: How much will Spider-Man: Brand New Day gross domestically before August 31, 2026?",
+      "url": "https://www.metaculus.com/questions/45091/",
+      "published_at": "2026-08-09T14:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\n*Spider-Man: Brand New Day*, directed by Destin Daniel Cretton and starring Tom Holland, opened in North American theaters on July 31, 2026. It set the record for the [biggest domestic opening weekend of all time with \\$360 million](https://variety.com/2026/film/box-office/spider-man-brand-new-day-box-office-opening-record-avengers-endgame-1236826336/), surpassing *Avengers: Endgame*'s \\$357.1 million (2019, unadjusted), along with records for previews (\\$74.5M), opening day (\\$168M), [Monday (\\$47M), and Tuesday (\\$42M)](https://deadline.com/2026/08/box-office-spider-man-brand-new-day-tuesday-record-1237018454/). Its domestic cume stood at \\$449 million after five days, the fastest film ever to \\$400 million, and it [crossed \\$1 billion globally in six days](https://www.hollywoodreporter.com/movies/movie-news/spider-man-brand-new-day-billion-global-box-office-1236663765/), second only to *Endgame*.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 45087, \"question_id\": 45237}}`\n\nResolution Criteria:\nThis question will resolve as the cumulative domestic box office gross of *Spider-Man: Brand New Day* through August 30, 2026, according to [Box Office Mojo](https://www.boxofficemojo.com/release/rl2299756545/), as shown on the site on or after September 3, 2026.\n\nFine Print:\nThe box office will be calculated by summing the daily values through August 30.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/45087) which opened on 2026-08-08 17:00:00. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.boxofficemojo.com/release/rl2299756545/"
+        ],
+        "background_urls": [
+          "https://variety.com/2026/film/box-office/spider-man-brand-new-day-box-office-opening-record-avengers-endgame-1236826336/",
+          "https://deadline.com/2026/08/box-office-spider-man-brand-new-day-tuesday-record-1237018454/",
+          "https://www.hollywoodreporter.com/movies/movie-news/spider-man-brand-new-day-billion-global-box-office-1236663765/"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "film_box_office",
+    "official_resolution_urls": [
+      "https://www.boxofficemojo.com/release/rl2299756545/"
+    ],
+    "key_facts": [
+      "Spider-Man: Brand New Day opened in North American theaters on July 31, 2026.",
+      "It set the record for biggest domestic opening weekend at $360 million, surpassing Avengers: Endgame's $357.1 million unadjusted.",
+      "Opening-related records reported: $74.5M previews, $168M opening day, $47M Monday, and $42M Tuesday.",
+      "Domestic cumulative gross stood at $449 million after five days, described as the fastest film ever to $400 million.",
+      "It crossed $1 billion globally in six days, second only to Avengers: Endgame."
+    ],
+    "baseline_metrics": [
+      "Domestic opening weekend: $360 million",
+      "Avengers: Endgame comparison: $357.1 million unadjusted",
+      "Domestic cumulative gross after five days: $449 million",
+      "Global gross: crossed $1 billion in six days"
+    ],
+    "key_dates_and_deadlines": [
+      "Question open_time: 2026-08-09T14:00:00Z",
+      "Question scheduled_close_time: 2026-08-09T17:00:00Z",
+      "North American theatrical opening: July 31, 2026",
+      "Domestic gross measurement cutoff: through August 30, 2026; Box Office Mojo snapshot on or after September 3, 2026"
+    ],
+    "resolution_edge_cases": [
+      "Resolve using cumulative domestic box office gross through August 30, 2026, according to Box Office Mojo.",
+      "The calculation is the sum of daily domestic values through August 30.",
+      "Resolution uses the Box Office Mojo page as shown on or after September 3, 2026.",
+      "Numeric scaling bounds are $750,000,000 to $1,050,000,000 with both bounds open."
+    ],
+    "information_gaps": [
+      "The official Box Office Mojo resolution page was not scraped because live content lacks verified pre-cutoff status under strict no-leakage.",
+      "No verified daily domestic gross figures after the reported five-day $449 million cume were supplied before open_time.",
+      "Generic news search and historical prediction-market snapshots were unavailable or disabled, so no additional pre-cutoff estimates were verified."
+    ],
+    "compressed_summary": "As of the August 9, 2026 open time, Spider-Man: Brand New Day had opened July 31 with a record $360 million domestic opening weekend and reached a $449 million domestic cume after five days. Reported records included $74.5M previews, $168M opening day, $47M Monday, and $42M Tuesday, while the film crossed $1 billion globally in six days. Resolution requires the cumulative domestic gross through August 30, 2026, summed from daily values and checked against Box Office Mojo on or after September 3, 2026. Verified pre-cutoff data do not include domestic daily figures beyond the five-day $449 million cume."
+  },
+  "created_at_utc": "2026-12-24T14:13:43.561228+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1180,
+    "completion_tokens": 1332,
+    "total_tokens": 2512
+  },
+  "compression_latency_seconds": 4.8842,
+  "warnings": []
+}

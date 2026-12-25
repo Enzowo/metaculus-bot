@@ -1,0 +1,124 @@
+{
+  "post_id": 45044,
+  "question_id": 45193,
+  "title": "What will be the average price of diesel in the lower Atlantic U.S. on August 31, 2026?",
+  "question_type": "numeric",
+  "open_time": "2026-08-11T12:00:00Z",
+  "scheduled_close_time": "2026-08-11T15:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "energy_prices_diesel",
+  "official_resolution_urls": [
+    "https://www.eia.gov/petroleum/gasdiesel/"
+  ],
+  "search_queries": [
+    "site:eia.gov/petroleum/gasdiesel Lower Atlantic On-Highway Diesel August 2026",
+    "EIA Gasoline and Diesel Fuel Update Lower Atlantic diesel price history before:2026-08-11",
+    "\"Lower Atlantic\" \"On-Highway Diesel\" price August 31 2026 EIA"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://www.eia.gov/petroleum/gasdiesel/), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: What will be the average price of diesel in the lower Atlantic U.S. on August 31, 2026?",
+      "url": "https://www.metaculus.com/questions/45044/",
+      "published_at": "2026-08-11T12:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nFox 5 Atlanta: [Truckers hurt as Georgia diesel prices hit $5 a gallon](https://www.fox5atlanta.com/video/fmc-sz0jc0t9t7hpft26)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"1c9035945a851825\", \"sheet_id\": \"157\"}}`\n\nResolution Criteria:\nThis question resolves as the average price of Lower Atlantic On-Highway Diesel in dollars per gallon for August 31, 2026 according to the U.S. Energy Information Administration's [Gasoline and Diesel Fuel Update](https://www.eia.gov/petroleum/gasdiesel/) for or closest to that date.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.eia.gov/petroleum/gasdiesel/"
+        ],
+        "background_urls": [
+          "https://www.fox5atlanta.com/video/fmc-sz0jc0t9t7hpft26"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "energy_prices_diesel",
+    "official_resolution_urls": [
+      "https://www.eia.gov/petroleum/gasdiesel/"
+    ],
+    "key_facts": [
+      "Question asks for the average price of Lower Atlantic On-Highway Diesel in dollars per gallon on August 31, 2026.",
+      "Resolution uses the U.S. Energy Information Administration's Gasoline and Diesel Fuel Update for, or closest to, August 31, 2026.",
+      "Official resolution URL: https://www.eia.gov/petroleum/gasdiesel/.",
+      "Trading window: open 2026-08-11T12:00:00Z; scheduled close 2026-08-11T15:00:00Z.",
+      "Embedded context links a Fox 5 Atlanta headline about Georgia diesel prices reaching $5 per gallon; no EIA Lower Atlantic baseline value is supplied.",
+      "Scaling interval is 4.5 to 5.6 with both lower and upper bounds open."
+    ],
+    "baseline_metrics": [
+      "Scaling bounds: 4.5 < value < 5.6 dollars per gallon (open interval).",
+      "Embedded headline reference: Georgia diesel prices at $5 per gallon (context only; not identified as the EIA Lower Atlantic average)."
+    ],
+    "key_dates_and_deadlines": [
+      "Open time: 2026-08-11T12:00:00Z",
+      "Scheduled close time: 2026-08-11T15:00:00Z",
+      "Resolution target date: 2026-08-31",
+      "Resolution source: EIA Gasoline and Diesel Fuel Update for or closest to 2026-08-31"
+    ],
+    "resolution_edge_cases": [
+      "Metric must be Lower Atlantic On-Highway Diesel, not Georgia-specific or other regional diesel.",
+      "Unit is dollars per gallon.",
+      "Use the EIA update for or closest to August 31, 2026, per resolution criteria.",
+      "Bounds are open: values must be strictly greater than 4.5 and strictly less than 5.6."
+    ],
+    "information_gaps": [
+      "Official EIA resolution page was skipped because live scraping is unverified against the strict pre-cutoff rule.",
+      "No verified pre-cutoff EIA Lower Atlantic diesel price history or current value is available.",
+      "Generic news search and prediction-market anchor data are disabled or unavailable due to missing credentials and unverified cutoff support."
+    ],
+    "compressed_summary": "As of open_time on 2026-08-11, the verified pre-cutoff record consists only of question-embedded context and resolution criteria. The question resolves to the average Lower Atlantic On-Highway Diesel price in dollars per gallon on August 31, 2026, using the EIA Gasoline and Diesel Fuel Update for or closest to that date. The trading window is 12:00-15:00 UTC on August 11, 2026, and the numeric scale is an open interval from 4.5 to 5.6. An embedded Fox 5 Atlanta headline mentions Georgia diesel at $5 per gallon, but no verified EIA regional price baseline is available."
+  },
+  "created_at_utc": "2026-12-24T14:13:48.839099+00:00",
+  "compression_usage": {
+    "prompt_tokens": 898,
+    "completion_tokens": 1684,
+    "total_tokens": 2582
+  },
+  "compression_latency_seconds": 6.1141,
+  "warnings": []
+}

@@ -1,0 +1,115 @@
+{
+  "post_id": 45181,
+  "question_id": 45374,
+  "title": "Will the U.S. and Argentina have signed a new 123 civil nuclear cooperation agreement as of September 10, 2026?",
+  "question_type": "binary",
+  "open_time": "2026-08-19T09:00:00Z",
+  "scheduled_close_time": "2026-08-19T12:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "energy_commodities",
+  "official_resolution_urls": [],
+  "search_queries": [
+    "U.S. Argentina 123 Agreement signed new civil nuclear cooperation September 2026",
+    "Argentina Estados Unidos acuerdo cooperación nuclear 123 firma 2026",
+    "U.S. Department of State 123 agreement Argentina transmittal Congress 2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "No external official resolution URL detected in criteria/fine_print."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: Will the U.S. and Argentina have signed a new 123 civil nuclear cooperation agreement as of September 10, 2026?",
+      "url": "https://www.metaculus.com/questions/45181/",
+      "published_at": "2026-08-19T09:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nThe United States and Argentina have a bilateral civil nuclear cooperation agreement (\"123 Agreement,\" under Section 123 of the U.S. Atomic Energy Act) that entered into force on October 16, 1997 and is scheduled to expire on October 16, 2027. Such agreements provide the legal framework for civil nuclear trade, technology transfer, and cooperation, conditioned on nonproliferation assurances.\n\nAt the 19th meeting of the U.S.-Argentina Joint Standing Committee on Nuclear Energy Cooperation (Washington, February 25-27, 2026), both delegations, in a joint statement issued March 5, 2026, \"reaffirmed their commitment to swiftly complete negotiations on the text of a new Agreement for Cooperation ... to replace the current agreement, which expires in 2027.\" Reporting indicates a draft text was advanced at the February 2026 technical meeting, but as of August 2026 no signing has been announced; official U.S. (State/DOE) and Congressional Research Service listings still show only the 1997-2027 agreement.\n\nUnder U.S. law, after a new 123 agreement is signed it must undergo a presidential determination, transmittal to Congress, and a statutory congressional review period (typically 90 days of continuous session) before it can enter into force. Signing is therefore a distinct, earlier step than entry into force. Cooperation has been deepening (e.g. Argentina joining the U.S.-led FIRST program in September 2025, memoranda on critical mineral supply chains, and private-investment projects such as Nano Energy-Dioxitek), creating political momentum toward concluding a new agreement, but negotiations remained officially ongoing as of the latest statements, and the current agreement does not expire until October 2027, reducing time pressure for an immediate signing.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"c3599dd53e7bd93e\", \"sheet_id\": \"171\"}}`\n\nResolution Criteria:\nThis question resolves YES if, as of September 10, 2026 (0:00 UTC), the government of the United States and the government of Argentina have formally signed a new bilateral Agreement for Cooperation Concerning Peaceful Uses of Nuclear Energy (a \"123 Agreement\" under Section 123 of the U.S. Atomic Energy Act). Resolution is based on an official announcement by the U.S. Department of State or U.S. Department of Energy, an official statement from the government of Argentina (e.g. the Cancillería or the office responsible for nuclear affairs), or reporting from [credible sources](https://www.metaculus.com/faq/#definitions) confirming that authorized representatives of both governments have signed the text of the new agreement. If no such signing has occurred as of that time, the question resolves NO.\n\nFine Print:\nA mere extension of the existing 1997 agreement (rather than a newly signed replacement agreement) does not count.",
+      "metadata": {
+        "official_resolution_urls": [],
+        "background_urls": []
+      }
+    }
+  ],
+  "summary": {
+    "domain": "energy_commodities",
+    "official_resolution_urls": [],
+    "key_facts": [
+      "Existing U.S.-Argentina 123 Agreement entered into force October 16, 1997 and expires October 16, 2027.",
+      "At the 19th U.S.-Argentina Joint Standing Committee on Nuclear Energy Cooperation meeting (Washington, February 25-27, 2026), delegations issued a March 5, 2026 joint statement reaffirming commitment to swiftly complete negotiations on text for a replacement agreement.",
+      "Reporting indicates a draft text was advanced at the February 2026 technical meeting, but as of August 2026 no signing had been announced.",
+      "Official U.S. State/DOE and Congressional Research Service listings still showed only the 1997-2027 agreement as of August 2026.",
+      "U.S. law requires a signed 123 agreement to undergo presidential determination, transmittal to Congress, and a statutory congressional review period (typically 90 days of continuous session) before entry into force; signing is a distinct earlier step.",
+      "Cooperation has deepened via Argentina joining the U.S.-led FIRST program in September 2025, critical mineral supply chain memoranda, and private projects such as Nano Energy-Dioxitek."
+    ],
+    "baseline_metrics": [
+      "Existing agreement term: October 16, 1997 to October 16, 2027",
+      "Congressional review period: typically 90 days of continuous session"
+    ],
+    "key_dates_and_deadlines": [
+      "Question open_time: 2026-08-19T09:00:00Z",
+      "Question scheduled_close_time: 2026-08-19T12:00:00Z",
+      "Resolution date: September 10, 2026",
+      "Current 123 Agreement expiry: October 16, 2027"
+    ],
+    "resolution_edge_cases": [
+      "Resolution hinges on signing of a new agreement, not entry into force; congressional review and presidential transmittal are subsequent steps.",
+      "Must be a new 123 civil nuclear cooperation agreement replacing the 1997 agreement, not merely a memorandum or joint statement.",
+      "No signing had been announced as of August 2026, per official U.S. listings."
+    ],
+    "information_gaps": [
+      "General news/web search was disabled due to missing credentials, so post-context news through the close time could not be verified.",
+      "No official resolution URL was provided; verification would require State/DOE or Federal Register records.",
+      "Live prediction market anchoring was skipped due to lack of verified historical pre-cutoff snapshots."
+    ],
+    "compressed_summary": "As of the August 19, 2026 open time, the U.S. and Argentina had an existing 123 civil nuclear cooperation agreement in force since October 16, 1997, expiring October 16, 2027. A February 25-27, 2026 Joint Standing Committee meeting produced a March 5, 2026 joint statement reaffirming commitment to swiftly complete negotiations on replacement text, and reporting indicated a draft was advanced at that technical meeting. However, as of August 2026 no signing had been announced, and official State/DOE and CRS listings still showed only the 1997-2027 agreement. Signing would be a distinct earlier step before presidential determination, congressional transmittal, and the typically 90-day congressional review period required for entry into force."
+  },
+  "created_at_utc": "2026-12-24T14:13:35.010660+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1032,
+    "completion_tokens": 807,
+    "total_tokens": 1839
+  },
+  "compression_latency_seconds": 3.017,
+  "warnings": []
+}

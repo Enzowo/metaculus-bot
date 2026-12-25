@@ -1,0 +1,118 @@
+{
+  "post_id": 45203,
+  "question_id": 45395,
+  "title": "Will a U.S. federal agency announce new or expanded model evaluation agreements with both OpenAI and Anthropic before September 3, 2026?",
+  "question_type": "binary",
+  "open_time": "2026-08-15T20:00:00Z",
+  "scheduled_close_time": "2026-08-15T23:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "ai_policy",
+  "official_resolution_urls": [],
+  "search_queries": [
+    "CAISI NIST OpenAI Anthropic model evaluation agreement August 2026",
+    "U.S. federal agency announces expanded frontier model evaluation agreements OpenAI Anthropic before September 3 2026",
+    "CAISI voluntary pre-deployment evaluation agreements OpenAI Anthropic 2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "No external official resolution URL detected in criteria/fine_print."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: Will a U.S. federal agency announce new or expanded model evaluation agreements with both OpenAI and Anthropic before September 3, 2026?",
+      "url": "https://www.metaculus.com/questions/45203/",
+      "published_at": "2026-08-15T20:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nThe Center for AI Standards and Innovation, or CAISI, is located within the National Institute of Standards and Technology. CAISI serves as a principal federal contact for testing commercial AI systems, establishing voluntary agreements with developers, and evaluating capabilities that may create cybersecurity, biosecurity, chemical, or other national-security risks. Its institutional role therefore connects private frontier-model development with federal testing capacity.\n\nOn May 5, 2026, CAISI [announced agreements with Google DeepMind, Microsoft, and xAI](https://content.govdelivery.com/accounts/USNIST/bulletins/415cadf?utm_source=chatgpt.com). The agreements provide for pre-deployment evaluations and targeted research concerning frontier-AI capabilities and security. CAISI had previously developed arrangements involving OpenAI and Anthropic.\n\nThis question asks whether that system will broaden to at least two additional developers during the next several weeks. It does not merely track whether the government discusses AI safety or publishes another benchmark. It tests whether the federal government expands its direct institutional access to developers’ models for security testing.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 44708, \"question_id\": 44859}}`\n\nResolution Criteria:\nThis question will resolve as Yes if, after August 10 and before September 3, 2026 ET, a U.S. federal agency officially announces new or materially expanded voluntary agreements under which a federal agency evaluates frontier models from both OpenAI and Anthropic for cybersecurity, national security, capabilities, or another explicitly identified frontier-model security risk.\n\nFine Print:\n* The two companies need not be covered in the same announcement.\n* Expansions of pre-existing arrangements count only if the announcement identifies a previously not-covered model family, access arrangement, testing scope, or evaluation domain.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/44708) which opened on 2026-08-12 17:00:00. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
+      "metadata": {
+        "official_resolution_urls": [],
+        "background_urls": [
+          "https://content.govdelivery.com/accounts/USNIST/bulletins/415cadf"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "ai_policy",
+    "official_resolution_urls": [],
+    "key_facts": [
+      "CAISI is within NIST and serves as a principal federal contact for testing commercial AI systems, voluntary developer agreements, and national-security risk evaluations.",
+      "On 2026-05-05, CAISI announced agreements with Google DeepMind, Microsoft, and xAI covering pre-deployment evaluations and targeted frontier-AI capability and security research.",
+      "CAISI had previously developed arrangements involving OpenAI and Anthropic.",
+      "Resolution requires an official U.S. federal agency announcement of new or materially expanded voluntary agreements under which a federal agency evaluates frontier models from both OpenAI and Anthropic.",
+      "The question is intended to test expanded federal institutional access to models for security testing, not merely AI-safety discussion or publication of another benchmark."
+    ],
+    "baseline_metrics": [
+      "2026-05-05: CAISI announced agreements with 3 developers: Google DeepMind, Microsoft, and xAI.",
+      "Resolution requires coverage of 2 named developers: OpenAI and Anthropic.",
+      "Resolution interval: after 2026-08-10 ET and before 2026-09-03 ET."
+    ],
+    "key_dates_and_deadlines": [
+      "Open time: 2026-08-15T20:00:00Z.",
+      "Scheduled close time: 2026-08-15T23:00:00Z.",
+      "Resolution eligibility begins strictly after 2026-08-10 in ET.",
+      "Resolution deadline is strictly before 2026-09-03 in ET."
+    ],
+    "resolution_edge_cases": [
+      "Both OpenAI and Anthropic must be covered by new or materially expanded agreements; prior arrangements alone do not satisfy the criterion.",
+      "The announcement must come from a U.S. federal agency and concern federal evaluation of frontier models.",
+      "General AI-safety discussion or a new benchmark publication is not sufficient.",
+      "The embedded resolution criteria are truncated after 'Anth', leaving exact fine print and precise ET boundary handling unverified."
+    ],
+    "information_gaps": [
+      "No official resolution URL was detected or supplied.",
+      "The full resolution criteria/fine print is truncated in the provided pre-cutoff context.",
+      "General news search and prediction-market anchoring were disabled or unavailable under verified pre-cutoff conditions."
+    ],
+    "compressed_summary": "As of the 2026-08-15 open time, verified context identifies CAISI within NIST as the principal federal contact for voluntary frontier-model evaluation agreements. CAISI announced agreements with Google DeepMind, Microsoft, and xAI on 2026-05-05, while noting prior arrangements involving OpenAI and Anthropic. The question asks whether, after 2026-08-10 and before 2026-09-03 ET, a U.S. federal agency officially announces new or materially expanded evaluation agreements covering both OpenAI and Anthropic. No official resolution URL or full fine print was retrieved, and the provided criteria are truncated."
+  },
+  "created_at_utc": "2026-12-24T14:13:37.922906+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1007,
+    "completion_tokens": 1579,
+    "total_tokens": 2586
+  },
+  "compression_latency_seconds": 6.0441,
+  "warnings": []
+}

@@ -1,0 +1,129 @@
+{
+  "post_id": 45173,
+  "question_id": 45362,
+  "title": "What will be the percentage change in the S&P 500 from close of Aug 26, 2026 to open of Aug 31, 2026?",
+  "question_type": "numeric",
+  "open_time": "2026-08-13T14:00:00Z",
+  "scheduled_close_time": "2026-08-13T17:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "finance_equity_index",
+  "official_resolution_urls": [
+    "https://uk.finance.yahoo.com/quote/%5EGSPC/history/"
+  ],
+  "search_queries": [
+    "Jackson Hole 2026 symposium August 27-29 Financial Innovation Implications for Payments and Policy",
+    "S&P 500 historical performance after first day of Jackson Hole symposium average 0.5%",
+    "S&P 500 Jackson Hole symposium market volatility Federal Reserve monetary policy outlook before August 13 2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://uk.finance.yahoo.com/quote/%5EGSPC/history/), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: What will be the percentage change in the S&P 500 from close of Aug 26, 2026 to open of Aug 31, 2026?",
+      "url": "https://www.metaculus.com/questions/45173/",
+      "published_at": "2026-08-13T14:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nThe [Jackson Hole Economic Policy Symposium](https://www.kansascityfed.org/research/jackson-hole-economic-symposium/about-jackson-hole-economic-symposium/) is an annual event hosted by the Federal Reserve Bank of Kansas City in Jackson Hole, Wyoming. It brings together central bankers, policymakers, academics, and economists from around the world and is one of the longest-standing central banking conferences in the world. Given the participants and the topics being discussed, there is substantial interest in the symposium. In particular, investors are given some clarity about the Federal Reserve System's plans for monetary policy. This in turn can reduce volatility in the markets.\n\n[Some data analysis](https://ceooutlookmagazine.com/news/what-can-we-learn-from-historical-stock-market-performance-after-jackson-hole/) shows\n\n> the Dow Jones Industrial Average has gained an average of 0.3% in the month following the first day of the Jackson Hole meeting since 1978. The S\\&P 500 has risen an average of 0.5%, and the Nasdaq Composite has climbed an average of 0.9%.\n\nFor example, [the US stock market surged](https://markethighlow.com/us-stock-market-jumps-as-powell-signals-possible-rate-cuts-at-jackson-hole-august-22-2025/) on August 22, 2025, after Federal Reserve Chair Jerome Powell delivered a speech hinting at interest rate cuts at the symposium.\n\nThe 2026 Symposium will take place August 27-29 with the topic of \"Financial Innovation: Implications for Payments and Policy.\"\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 44532, \"question_id\": 44678}}`\n\nResolution Criteria:\nThis question will resolve as the percentage change from the non-adjusted closing price of the S\\&P 500 Index (^GSPC) according to [Yahoo! Finance](https://uk.finance.yahoo.com/quote/%5EGSPC/history/) on August 26, 2026, to the open price of the S\\&P 500 on August 31, 2026. These prices are the last before the symposium and the first afterwards.\n\nFor example, if the dates were June 3 (\\$7,553.68 close) and June 8 (\\$7,440.57 open) the resolution would be -1.49742%.\n\nFine Print:\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/44532) which opened on 2026-08-10 17:00:00. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://uk.finance.yahoo.com/quote/%5EGSPC/history/"
+        ],
+        "background_urls": [
+          "https://www.kansascityfed.org/research/jackson-hole-economic-symposium/about-jackson-hole-economic-symposium/",
+          "https://ceooutlookmagazine.com/news/what-can-we-learn-from-historical-stock-market-performance-after-jackson-hole/",
+          "https://markethighlow.com/us-stock-market-jumps-as-powell-signals-possible-rate-cuts-at-jackson-hole-august-22-2025/"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "finance_equity_index",
+    "official_resolution_urls": [
+      "https://uk.finance.yahoo.com/quote/%5EGSPC/history/"
+    ],
+    "key_facts": [
+      "Question asks for the percentage change in the S&P 500 from the close on August 26, 2026 to the open on August 31, 2026.",
+      "The 2026 Jackson Hole Economic Policy Symposium is scheduled for August 27-29, 2026, with the topic 'Financial Innovation: Implications for Payments and Policy.'",
+      "The symposium is hosted by the Federal Reserve Bank of Kansas City and is watched for clarity on Federal Reserve monetary policy plans.",
+      "Cited historical analysis says the S&P 500 has risen an average of 0.5% in the month following the first day of the Jackson Hole meeting since 1978.",
+      "The cited analysis also gives average gains of 0.3% for the Dow Jones Industrial Average and 0.9% for the Nasdaq Composite over the same post-first-day window.",
+      "A cited example states U.S. stocks surged on August 22, 2025 after Fed Chair Jerome Powell hinted at possible rate cuts at Jackson Hole."
+    ],
+    "baseline_metrics": [
+      "Historical average S&P 500 gain in the month following the first Jackson Hole meeting day since 1978: +0.5%",
+      "Historical average Dow Jones Industrial Average gain over the same window: +0.3%",
+      "Historical average Nasdaq Composite gain over the same window: +0.9%",
+      "Scaling bounds for the question value: min -2.0%, max 5.0%, open lower and upper bounds"
+    ],
+    "key_dates_and_deadlines": [
+      "Question open_time: 2026-08-13T14:00:00Z",
+      "Question scheduled_close_time: 2026-08-13T17:00:00Z",
+      "S&P 500 close reference date: 2026-08-26",
+      "S&P 500 open reference date: 2026-08-31",
+      "Jackson Hole Economic Policy Symposium: 2026-08-27 to 2026-08-29"
+    ],
+    "resolution_edge_cases": [
+      "Resolution uses S&P 500 close on August 26, 2026 and open on August 31, 2026, not the Jackson Hole meeting dates themselves.",
+      "The provided context does not explicitly state the exact percentage-change formula, index price field, or market timezone for the close/open observations.",
+      "The answer should be expressed in percentage points as a percent change and is constrained by open bounds at -2.0% and 5.0%.",
+      "The indexed S&P 500 series on the official Yahoo Finance history page is ^GSPC."
+    ],
+    "information_gaps": [
+      "The official resolution page was not scraped under the time-cutoff policy, so actual close/open values and exact history-table fields are unavailable pre-cutoff.",
+      "No verified pre-cutoff current S&P 500 level, market pricing, or post-August-13 news is available because external news and prediction-market sources were disabled or unverified.",
+      "The exact resolution formula and timezone are not fully specified in the verified context."
+    ],
+    "compressed_summary": "As of the question open time, the verified context establishes a numeric S&P 500 question measuring percentage change from the August 26, 2026 close to the August 31, 2026 open, with bounds from -2.0% to 5.0% and Yahoo Finance ^GSPC history as the official resolution source. The 2026 Jackson Hole symposium is scheduled for August 27-29, 2026, with the theme 'Financial Innovation: Implications for Payments and Policy.' Cited historical analysis reports average S&P 500 gains of 0.5% in the month after the first Jackson Hole meeting day since 1978, alongside 0.3% for the Dow and 0.9% for the Nasdaq. No verified target-date market prices or exact resolution formula details were available pre-cutoff."
+  },
+  "created_at_utc": "2026-12-24T14:13:44.511473+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1133,
+    "completion_tokens": 1653,
+    "total_tokens": 2786
+  },
+  "compression_latency_seconds": 6.1335,
+  "warnings": []
+}

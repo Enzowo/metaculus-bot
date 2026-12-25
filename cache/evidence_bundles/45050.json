@@ -1,0 +1,126 @@
+{
+  "post_id": 45050,
+  "question_id": 45199,
+  "title": "As of September 2, 2026, how many people will be impacted by tech layoffs according to TrueUp?",
+  "question_type": "numeric",
+  "open_time": "2026-08-13T21:00:00Z",
+  "scheduled_close_time": "2026-08-14T00:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "finance_fx",
+  "official_resolution_urls": [
+    "https://www.trueup.io/layoffs"
+  ],
+  "search_queries": [
+    "TrueUp tech layoffs tracker total people impacted August 2026",
+    "TrueUp layoffs 2026 tech layoffs total year to date before August 14 2026",
+    "tech layoffs tracker TrueUp September 2 2026 total impacted"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://www.trueup.io/layoffs), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: As of September 2, 2026, how many people will be impacted by tech layoffs according to TrueUp?",
+      "url": "https://www.metaculus.com/questions/45050/",
+      "published_at": "2026-08-13T21:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nTechCrunch: [The AI layoff wave is becoming a powder keg](https://techcrunch.com/2026/06/15/the-ai-layoff-wave-is-becoming-a-powder-keg/) \"Something strange is happening in tech right now. Companies are posting record profits and revenue while laying off tens of thousands of people, citing AI as the official explanation. So far this year, there have been an estimated 363 layoffs at tech companies this year, affecting nearly 150,000 people — a pace of about 974 people per day, 44% faster than last year — according to TrueUp, a tech job board and recruiting platform that also runs one of the most widely cited tech layoff trackers.\n\n\"The trend appears to be accelerating. Tech layoffs hit their highest single month in two years last month, with nearly 40,000 cuts, and AI was the most-cited reason for layoffs across every industry for the third month running, according to outplacement firm Challenger, Gray & Christmas.\"\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"fc67491598487174\", \"sheet_id\": \"164\"}}`\n\nResolution Criteria:\nThis question resolves as the number of people impacted by layoffs across tech companies according to TrueUp's [Tech Layoffs Tracker](https://www.trueup.io/layoffs), as displayed when the tracker is accessed by Metaculus on or after September 2, 2026.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.trueup.io/layoffs"
+        ],
+        "background_urls": [
+          "https://techcrunch.com/2026/06/15/the-ai-layoff-wave-is-becoming-a-powder-keg/"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "finance_fx",
+    "official_resolution_urls": [
+      "https://www.trueup.io/layoffs"
+    ],
+    "key_facts": [
+      "Resolution source is TrueUp's Tech Layoffs Tracker at https://www.trueup.io/layoffs.",
+      "Resolution value is the number of people impacted by layoffs across tech companies as displayed when Metaculus accesses the tracker on or after September 2, 2026.",
+      "TechCrunch reported on June 15, 2026 that TrueUp counted 363 tech layoffs that year affecting nearly 150,000 people.",
+      "The same report cited a pace of about 974 people per day, 44% faster than the prior year.",
+      "TechCrunch also cited nearly 40,000 tech layoffs in the prior month, described as the highest single month in two years.",
+      "The question numeric window is between 175,000 and 225,000 people, with open lower and upper bounds."
+    ],
+    "baseline_metrics": [
+      "363 tech layoffs year to date as of June 15, 2026, according to TrueUp.",
+      "Nearly 150,000 people impacted year to date as of June 15, 2026, according to TrueUp.",
+      "About 974 people per day, 44% faster than the prior year.",
+      "Nearly 40,000 layoffs in the month before the June 15, 2026 report."
+    ],
+    "key_dates_and_deadlines": [
+      "Question window opens at 2026-08-13T21:00:00Z.",
+      "Scheduled close time is 2026-08-14T00:00:00Z.",
+      "Resolution tracker access is on or after September 2, 2026.",
+      "Pre-cutoff background report was published June 15, 2026."
+    ],
+    "resolution_edge_cases": [
+      "Resolution is based on the value displayed on TrueUp's tracker when accessed on or after September 2, 2026, not on a fixed August cutoff date.",
+      "Unit is people, not number of layoff events or companies.",
+      "The target range is open-ended: 175,000 and 225,000 are excluded bounds by the question scaling.",
+      "Tracker updates after September 2, 2026 could affect the displayed figure."
+    ],
+    "information_gaps": [
+      "TrueUp's live tracker was not verified for its pre-cutoff value and is disabled under strict no-leakage rules.",
+      "No verified TrueUp total is available for August 13-14, 2026.",
+      "Generic news search and prediction-market historical snapshots were unavailable or disabled."
+    ],
+    "compressed_summary": "As of the August 13, 2026 open window, the only verified quantitative baseline is a June 15, 2026 TechCrunch report citing TrueUp: 363 tech layoffs affecting nearly 150,000 people year to date, about 974 people per day, and 44% faster than the prior year. The resolution source is TrueUp's Tech Layoffs Tracker, accessed on or after September 2, 2026, with the answer equal to the displayed number of people impacted. The live TrueUp page and other historical pre-cutoff sources were not verified and are disabled, so no August 2026 tracker total is available."
+  },
+  "created_at_utc": "2026-12-24T14:13:45.396717+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1054,
+    "completion_tokens": 998,
+    "total_tokens": 2052
+  },
+  "compression_latency_seconds": 3.945,
+  "warnings": []
+}

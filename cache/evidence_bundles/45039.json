@@ -1,0 +1,123 @@
+{
+  "post_id": 45039,
+  "question_id": 45188,
+  "title": "Who will be the largest Democratic donor in the 2026 cycle, as of September 1, 2026?",
+  "question_type": "multiple_choice",
+  "open_time": "2026-08-15T09:00:00Z",
+  "scheduled_close_time": "2026-08-15T12:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "elections/political_donors",
+  "official_resolution_urls": [
+    "https://www.washingtonpost.com/elections/interactive/2026/06/25/these-are-biggest-individual-donors-2026-election-cycle/"
+  ],
+  "search_queries": [
+    "Washington Post Top 50 donors 2026 election cycle Democratic donors as of September 1 2026",
+    "site:washingtonpost.com 2026 megadonors George Soros Majority Forward FEC",
+    "Washington Post biggest individual donors 2026 cycle Democratic-aligned donor leaderboard"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 1 official URL(s) (https://www.washingtonpost.com/elections/interactive/2026/06/25/these-are-biggest-individual-donors-2026-election-cycle/), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: Who will be the largest Democratic donor in the 2026 cycle, as of September 1, 2026?",
+      "url": "https://www.metaculus.com/questions/45039/",
+      "published_at": "2026-08-15T09:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nThe Washington Post, [Meet the megadonors pouring more than \\$1.3 billion into the 2026 election](https://www.washingtonpost.com/elections/interactive/2026/06/25/these-are-biggest-individual-donors-2026-election-cycle/):&#x20;\n\n> The top donors in American politics have poured more than \\$1.3 billion so far this cycle into influencing the country’s politics, according to a Washington Post analysis of Federal Election Commission data.\n\n> The donors lean Republican, and cash could prove critical for the GOP to maintain control of Congress in November. In the first half of 2026, Republican-leaning donors gave \\$880 million, compared with \\$290 million from Democratic-leaning givers and \\$200 million from bipartisan and special interest groups.\n\n> But most of the money, regardless of affiliation, was given to super PACs that can legally accept unlimited sums.\n\nAccording to the Post, as of August 1, 2026 the highest Democratic donors were:&#x20;\n\n1. George Soros: \\$102 million.\n2. Majority Forward: \\$61 million.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 45017, \"question_id\": 45170}}`\n\nResolution Criteria:\nThis question resolves as the Democratic-aligned donor, according to the Washington Post at its Top 50 donors [leaderboard](https://www.washingtonpost.com/elections/interactive/2026/06/25/these-are-biggest-individual-donors-2026-election-cycle/), who has donated the highest amount in the 2026 election cycle, as of September 1, 2026.\n\nFine Print:\nIf someone else is the top donor or in the event of a tie, the question resolves as **Other**.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/45017) which opened on 2026-08-03 12:00:00. This question will resolve based on the resolution criteria and fine print of the linked original question. However, if this question would resolve differently than the original question, then this question will be annulled. Additionally, if the original question's resolution could have been known before this question opened, then this question will be annulled.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.washingtonpost.com/elections/interactive/2026/06/25/these-are-biggest-individual-donors-2026-election-cycle/"
+        ],
+        "background_urls": []
+      }
+    }
+  ],
+  "summary": {
+    "domain": "elections/political_donors",
+    "official_resolution_urls": [
+      "https://www.washingtonpost.com/elections/interactive/2026/06/25/these-are-biggest-individual-donors-2026-election-cycle/"
+    ],
+    "key_facts": [
+      "Washington Post analysis of FEC data reported more than $1.3 billion donated so far in the 2026 cycle.",
+      "The Post reported Republican-leaning donors gave $880 million, Democratic-leaning givers $290 million, and bipartisan/special-interest groups $200 million in the first half of 2026.",
+      "Most money, regardless of affiliation, went to super PACs that can accept unlimited sums.",
+      "As of August 1, 2026, the Post's highest Democratic donors were George Soros at $102 million and Majority Forward at $61 million.",
+      "The question resolves based on the Washington Post Top 50 donors leaderboard as of September 1, 2026."
+    ],
+    "baseline_metrics": [
+      "George Soros: $102 million as of August 1, 2026",
+      "Majority Forward: $61 million as of August 1, 2026",
+      "Total 2026-cycle giving: more than $1.3 billion",
+      "First-half 2026 giving: $880 million Republican-leaning, $290 million Democratic-leaning, $200 million bipartisan/special interest"
+    ],
+    "key_dates_and_deadlines": [
+      "Question window opens: 2026-08-15T09:00:00Z",
+      "Scheduled close: 2026-08-15T12:00:00Z",
+      "Leaderboard data reported as of August 1, 2026",
+      "Resolution measurement date: September 1, 2026"
+    ],
+    "resolution_edge_cases": [
+      "If a donor other than George Soros or Majority Forward is the highest Democratic-aligned donor, resolution is Other.",
+      "If there is a tie for top Democratic-aligned donor, resolution is Other.",
+      "Resolution depends on the Washington Post Top 50 donors leaderboard, not raw FEC totals independently compiled.",
+      "Unit is none; options are George Soros, Majority Forward, and Other."
+    ],
+    "information_gaps": [
+      "The official Washington Post leaderboard was not live-scraped because of unverified time-cutoff restrictions.",
+      "General news search was disabled due to missing credentials, so no additional pre-cutoff corroboration was retrieved.",
+      "No prediction-market or FRED historical anchor was available for this question."
+    ],
+    "compressed_summary": "The verified pre-cutoff context states that the Washington Post's 2026 donor analysis found more than $1.3 billion in cycle giving, with Democratic-leaning donors contributing $290 million in the first half of 2026. As of August 1, 2026, the Post's top Democratic donors were George Soros at $102 million and Majority Forward at $61 million. The question resolves from the Post's Top 50 donors leaderboard as of September 1, 2026; any other top donor or a tie resolves as Other."
+  },
+  "created_at_utc": "2026-12-24T14:13:56.019841+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1184,
+    "completion_tokens": 1105,
+    "total_tokens": 2289
+  },
+  "compression_latency_seconds": 6.9705,
+  "warnings": []
+}

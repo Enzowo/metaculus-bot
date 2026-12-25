@@ -1,0 +1,127 @@
+{
+  "post_id": 45042,
+  "question_id": 45191,
+  "title": "What state will have the hottest temperature on August 31, 2026?",
+  "question_type": "multiple_choice",
+  "open_time": "2026-08-10T00:00:00Z",
+  "scheduled_close_time": "2026-08-10T03:00:00Z",
+  "strict_no_leakage": true,
+  "domain": "weather_temperature_ranking",
+  "official_resolution_urls": [
+    "https://www.ogimet.com/ranking.phtml.en",
+    "https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send"
+  ],
+  "search_queries": [
+    "site:ogimet.com/cgi-bin/gsynext lang=en state=United+S rank=10 ano=2026 mes=08 day=31 hora=23",
+    "Ogimet United States highest maximum temperature ranking August 31 2026 23:00",
+    "Ogimet ranking.phtml.en highest temperature United States Texas Arizona Nevada August 31 2026"
+  ],
+  "source_statuses": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "fetched",
+      "item_count": 1,
+      "note": "Author-supplied pre-open background, resolution criteria, and fine print."
+    },
+    {
+      "source_name": "official_resolution_page",
+      "category": "official_resolution_page",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Identified 2 official URL(s) (https://www.ogimet.com/ranking.phtml.en, https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send), but live page scraping is marked unverified_time_cutoff and disabled under strict_no_leakage."
+    },
+    {
+      "source_name": "historical_finance_macro_fred",
+      "category": "historical_finance_macro",
+      "time_cutoff_status": "verified_time_cutoff",
+      "status": "not_applicable",
+      "item_count": 0,
+      "note": "Question does not map to a configured FRED historical macro series."
+    },
+    {
+      "source_name": "general_news_search",
+      "category": "general_news_search",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "disabled_missing_credentials",
+      "item_count": 0,
+      "note": "ASKNEWS_CLIENT_ID / ASKNEWS_CLIENT_SECRET not configured; generic web/news search without reliable historical cutoff is marked unverified_time_cutoff and disabled."
+    },
+    {
+      "source_name": "prediction_market_anchor",
+      "category": "prediction_market_anchor",
+      "time_cutoff_status": "unverified_time_cutoff",
+      "status": "skipped_unverified_time_cutoff",
+      "item_count": 0,
+      "note": "Live prediction market endpoints lack verified historical pre-cutoff snapshot support for resolved questions; marked unverified_time_cutoff and disabled."
+    }
+  ],
+  "items": [
+    {
+      "source_name": "question_embedded_context",
+      "category": "question_embedded_context",
+      "title": "Question Context: What state will have the hottest temperature on August 31, 2026?",
+      "url": "https://www.metaculus.com/questions/45042/",
+      "published_at": "2026-08-10T00:00:00+00:00",
+      "cutoff_verified": true,
+      "time_cutoff_status": "verified_time_cutoff",
+      "snippet": "Description:\nOn August 31, 2025, the hottest temperature was [reported](https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2025&mes=08&day=31&hora=23&Send=send) at 41.1 Celsius degrees. at Phoenix Sky Harbor International Airport in Arizona.\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"6300e03bff461528\", \"sheet_id\": \"155\"}}`\n\nResolution Criteria:\nThis question resolves as the state with the weather station recording the highest maximum temperature in the United States according to [Ogimet](https://www.ogimet.com/ranking.phtml.en) on August 31, 2026. A state other than the three listed resolves as Other.\n\nFine Print:\nEnsure hour is set to 23. \n\nFor example on May 31, 2026, three weather stations recorded the highest maximum temperature [were](https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send) Abilene Regional Airport, Lubbock International Airport, and Sheppard Air Force Base, all in Texas. \n\nIn the event of multiple weather stations from multiple states having the same highest temperature, the question resolves to the one with the most weather stations recording that temperature. In the event of a tie, the question resolves to the state appearing as its own named option or the state that appears first alphabetically.",
+      "metadata": {
+        "official_resolution_urls": [
+          "https://www.ogimet.com/ranking.phtml.en",
+          "https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send"
+        ],
+        "background_urls": [
+          "https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2025&mes=08&day=31&hora=23&Send=send"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "domain": "weather_temperature_ranking",
+    "official_resolution_urls": [
+      "https://www.ogimet.com/ranking.phtml.en",
+      "https://www.ogimet.com/cgi-bin/gsynext?lang=en&state=United+S&rank=10&ano=2026&mes=05&day=31&hora=23&Send=send"
+    ],
+    "key_facts": [
+      "Question resolves to the U.S. state whose weather station records the highest maximum temperature according to Ogimet on August 31, 2026.",
+      "Options are Texas, Arizona, Nevada, and Other; a state other than the three listed resolves as Other.",
+      "The Ogimet query must have hour set to 23.",
+      "On August 31, 2025, the hottest temperature was reported as 41.1 degrees Celsius at Phoenix Sky Harbor International Airport in Arizona.",
+      "On May 31, 2026, three stations recorded the highest maximum temperature: Abilene Regional Airport, Lubbock International Airport, and Sheppard Air Force Base, all in Texas.",
+      "If multiple states have the same highest temperature, resolve to the state with the most stations recording that temperature; further ties resolve to a state appearing as its own named option or first alphabetically."
+    ],
+    "baseline_metrics": [
+      "41.1 degrees Celsius: hottest reported U.S. temperature on August 31, 2025, at Phoenix Sky Harbor International Airport, Arizona.",
+      "3 weather stations tied for highest maximum temperature on May 31, 2026, all in Texas."
+    ],
+    "key_dates_and_deadlines": [
+      "Window open: 2026-08-10T00:00:00Z.",
+      "Scheduled close: 2026-08-10T03:00:00Z.",
+      "Resolution observation date: August 31, 2026, using Ogimet hour 23.",
+      "Official example query date used: May 31, 2026."
+    ],
+    "resolution_edge_cases": [
+      "Unit is degrees Celsius as reported by Ogimet.",
+      "Any non-listed state resolves as Other.",
+      "Multiple states tied at the highest temperature resolve by number of stations recording that temperature.",
+      "If still tied, resolve to the state appearing as its own named option or first alphabetically."
+    ],
+    "information_gaps": [
+      "Official Ogimet resolution pages were not scraped because live access was marked unverified_time_cutoff under strict_no_leakage.",
+      "No verified pre-cutoff observation or forecast for August 31, 2026 is available because the target date is after the question window.",
+      "General news search and prediction-market snapshots were unavailable due to disabled credentials or unverified historical cutoff support."
+    ],
+    "compressed_summary": "As of open_time, the verified context establishes an Ogimet-based U.S. state temperature ranking for August 31, 2026, with options Texas, Arizona, Nevada, and Other, and requires the query hour to be set to 23. Baseline examples show Arizona at 41.1 C on August 31, 2025, and a Texas three-station tie on May 31, 2026. Tie-breaking favors the state with the most stations at the top temperature, then a named option or alphabetical order. No verified post-cutoff observations or forecasts for August 31, 2026 are included."
+  },
+  "created_at_utc": "2026-12-24T14:13:57.008526+00:00",
+  "compression_usage": {
+    "prompt_tokens": 1181,
+    "completion_tokens": 1506,
+    "total_tokens": 2687
+  },
+  "compression_latency_seconds": 9.8621,
+  "warnings": []
+}
