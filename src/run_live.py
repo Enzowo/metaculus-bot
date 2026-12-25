@@ -38,6 +38,7 @@ from src.config import (
 from src.forecaster import TwoStageForecaster
 from src.llm_client import LLMClientProtocol, MockLLMClient, OpenAICompatibleLLMClient
 from src.metaculus_adapter import MetaculusAdapter
+from src.notifier import TelegramNotifier
 from src.retrieval import RetrievalPipeline
 from src.sanitizer import sanitize_question
 from src.schemas import (
@@ -774,6 +775,12 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
         help="Optional post IDs to prioritize in selection.",
     )
     parser.add_argument("--concurrency", type=int, default=None)
+    parser.add_argument(
+        "--notify-always",
+        action="store_true",
+        default=False,
+        help="Always send Telegram notification even when submitted_ok==0 and failed==0.",
+    )
     parser.add_argument("--output-json", type=Path, default=None, help="Optional path to save run summary JSON.")
     parser.add_argument("--mock", action="store_true", help="Offline mock run without external LLM/API calls.")
     parser.add_argument("--log-level", default="INFO", choices=["DEBUG", "INFO", "WARNING", "ERROR"])
@@ -786,28 +793,40 @@ def main(argv: Optional[list[str]] = None) -> int:
         level=getattr(logging, args.log_level),
         format="%(asctime)s | %(levelname)-7s | %(name)s | %(message)s",
     )
+    notifier = TelegramNotifier()
     try:
         config = load_config(
             require_api_key=not args.mock,
             max_concurrency=args.concurrency,
             strict_no_leakage=(args.mode != "live"),
         )
+        notifier = TelegramNotifier(
+            bot_token=config.telegram_bot_token,
+            chat_id=config.telegram_chat_id,
+        )
     except RuntimeError as exc:
         print(f"Configuration error: {exc}", file=sys.stderr)
+        notifier.notify_exception(tournament=args.tournament, dry_run=args.dry_run, error=exc)
         return 2
 
-    summary = asyncio.run(
-        run_live_tournament_async(
-            config,
-            mode=args.mode,
-            dry_run=args.dry_run,
-            tournament=args.tournament,
-            project_id=args.project_id,
-            max_questions=args.max_questions,
-            priority_post_ids=args.post_ids,
-            mock_mode=args.mock,
+    try:
+        summary = asyncio.run(
+            run_live_tournament_async(
+                config,
+                mode=args.mode,
+                dry_run=args.dry_run,
+                tournament=args.tournament,
+                project_id=args.project_id,
+                max_questions=args.max_questions,
+                priority_post_ids=args.post_ids,
+                mock_mode=args.mock,
+            )
         )
-    )
+    except Exception as exc:
+        logger.exception("Unhandled exception in live tournament runner")
+        notifier.notify_exception(tournament=args.tournament, dry_run=args.dry_run, error=exc)
+        raise
+
     print_live_report(summary)
 
     if args.output_json is not None:
@@ -830,6 +849,7 @@ def main(argv: Optional[list[str]] = None) -> int:
             encoding="utf-8",
         )
 
+    notifier.notify_run(summary, notify_always=args.notify_always)
     return 0 if summary.failed == 0 else 1
 
 
