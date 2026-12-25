@@ -89,6 +89,9 @@ class AppConfig(BaseModel):
     metaculus_token: str = Field(default="")
     metaculus_api_base: str = Field(default="https://www.metaculus.com/api")
 
+    telegram_bot_token: str = Field(default="")
+    telegram_chat_id: str = Field(default="")
+
     @model_validator(mode="after")
     def _validate_bounds(self) -> "AppConfig":
         if not (0.0 < self.prob_min < self.prob_max < 1.0):
@@ -193,6 +196,8 @@ def load_config(
         metaculus_token=os.getenv("METACULUS_TOKEN", "").strip(),
         metaculus_api_base=os.getenv("METACULUS_API_BASE", "https://www.metaculus.com/api").strip()
         or "https://www.metaculus.com/api",
+        telegram_bot_token=os.getenv("TELEGRAM_BOT_TOKEN", "").strip(),
+        telegram_chat_id=os.getenv("TELEGRAM_CHAT_ID", "").strip(),
     )
 
     if require_api_key and not cfg.has_valid_api_key():
